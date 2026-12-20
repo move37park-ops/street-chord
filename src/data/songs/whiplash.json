@@ -1,0 +1,208 @@
+{
+  "id": "aespa-whiplash",
+  "title": "Whiplash",
+  "artist": "aespa (에스파)",
+  "genre": "K-Pop",
+  "youtubeVideoId": "jWQx2f-CErU",
+  "durationSec": 195,
+  "bpm": 128,
+  "musicalKey": "F# Minor",
+  "difficulty": "HARD",
+  "playable": true,
+  "offsetMs": 0,
+  "description": "에스파 Whiplash 공식 MV와 함께 즐기는 테크노 하우스 임시 차트입니다. F#m - D - Bm7 - C#7 기반의 날카롭고 빠른 비트 전환이 특징입니다.",
+  "chords": [
+    {
+      "id": "whp-01",
+      "time": 4.4,
+      "chord": "F#m",
+      "section": "Intro"
+    },
+    {
+      "id": "whp-02",
+      "time": 5.81,
+      "chord": "D",
+      "section": "Intro"
+    },
+    {
+      "id": "whp-03",
+      "time": 7.21,
+      "chord": "Bm7",
+      "section": "Intro"
+    },
+    {
+      "id": "whp-04",
+      "time": 8.62,
+      "chord": "C#7",
+      "section": "Intro"
+    },
+    {
+      "id": "whp-05",
+      "time": 10.03,
+      "chord": "F#m",
+      "section": "Verse"
+    },
+    {
+      "id": "whp-06",
+      "time": 11.43,
+      "chord": "E",
+      "section": "Verse"
+    },
+    {
+      "id": "whp-07",
+      "time": 12.84,
+      "chord": "Dmaj7",
+      "section": "Verse"
+    },
+    {
+      "id": "whp-08",
+      "time": 14.24,
+      "chord": "C#7",
+      "section": "Verse"
+    },
+    {
+      "id": "whp-09",
+      "time": 15.65,
+      "chord": "F#m",
+      "section": "Verse"
+    },
+    {
+      "id": "whp-10",
+      "time": 17.06,
+      "chord": "E",
+      "section": "Verse"
+    },
+    {
+      "id": "whp-11",
+      "time": 18.46,
+      "chord": "Bm7",
+      "section": "Verse"
+    },
+    {
+      "id": "whp-12",
+      "time": 19.87,
+      "chord": "C#7",
+      "section": "Verse"
+    },
+    {
+      "id": "whp-13",
+      "time": 21.27,
+      "chord": "Dmaj7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "whp-14",
+      "time": 22.68,
+      "chord": "E",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "whp-15",
+      "time": 24.09,
+      "chord": "F#m7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "whp-16",
+      "time": 25.49,
+      "chord": "C#m7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "whp-17",
+      "time": 26.9,
+      "chord": "Dmaj7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "whp-18",
+      "time": 28.31,
+      "chord": "Bm7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "whp-19",
+      "time": 29.71,
+      "chord": "C#7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "whp-20",
+      "time": 31.12,
+      "chord": "C#7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "whp-21",
+      "time": 32.52,
+      "chord": "F#m",
+      "section": "Chorus"
+    },
+    {
+      "id": "whp-22",
+      "time": 33.93,
+      "chord": "D",
+      "section": "Chorus"
+    },
+    {
+      "id": "whp-23",
+      "time": 35.34,
+      "chord": "Bm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "whp-24",
+      "time": 36.74,
+      "chord": "C#7",
+      "section": "Chorus"
+    },
+    {
+      "id": "whp-25",
+      "time": 38.15,
+      "chord": "F#m",
+      "section": "Chorus"
+    },
+    {
+      "id": "whp-26",
+      "time": 39.56,
+      "chord": "D",
+      "section": "Chorus"
+    },
+    {
+      "id": "whp-27",
+      "time": 40.96,
+      "chord": "E",
+      "section": "Chorus"
+    },
+    {
+      "id": "whp-28",
+      "time": 42.37,
+      "chord": "C#7",
+      "section": "Chorus"
+    },
+    {
+      "id": "whp-29",
+      "time": 43.77,
+      "chord": "Bm7",
+      "section": "Bridge"
+    },
+    {
+      "id": "whp-30",
+      "time": 45.18,
+      "chord": "C#m7",
+      "section": "Bridge"
+    },
+    {
+      "id": "whp-31",
+      "time": 46.59,
+      "chord": "Dmaj7",
+      "section": "Bridge"
+    },
+    {
+      "id": "whp-32",
+      "time": 47.99,
+      "chord": "C#7",
+      "section": "Bridge"
+    }
+  ]
+}

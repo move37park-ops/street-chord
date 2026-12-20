@@ -1,0 +1,184 @@
+{
+  "id": "day6-you-were-beautiful",
+  "title": "예뻤어 (You Were Beautiful)",
+  "artist": "DAY6 (데이식스)",
+  "genre": "K-Band",
+  "youtubeVideoId": "BS7tz2rAOSA",
+  "durationSec": 283,
+  "bpm": 80,
+  "musicalKey": "Eb Major",
+  "difficulty": "NORMAL",
+  "playable": true,
+  "offsetMs": 0,
+  "description": "데이식스 예뻤어 공식 MV와 함께 연주하는 록 발라드 임시 차트입니다. Eb - Gm7 - Cm7 - Ab 중심의 감성적인 피아노 코드 진행으로 구성했습니다.",
+  "chords": [
+    {
+      "id": "ywb-01",
+      "time": 5.0,
+      "chord": "Eb",
+      "section": "Intro"
+    },
+    {
+      "id": "ywb-02",
+      "time": 8.0,
+      "chord": "Gm7",
+      "section": "Intro"
+    },
+    {
+      "id": "ywb-03",
+      "time": 11.0,
+      "chord": "Cm7",
+      "section": "Intro"
+    },
+    {
+      "id": "ywb-04",
+      "time": 14.0,
+      "chord": "Bb",
+      "section": "Intro"
+    },
+    {
+      "id": "ywb-05",
+      "time": 17.0,
+      "chord": "Ab",
+      "section": "Verse"
+    },
+    {
+      "id": "ywb-06",
+      "time": 20.0,
+      "chord": "Gm7",
+      "section": "Verse"
+    },
+    {
+      "id": "ywb-07",
+      "time": 23.0,
+      "chord": "Fm7",
+      "section": "Verse"
+    },
+    {
+      "id": "ywb-08",
+      "time": 26.0,
+      "chord": "Bb7",
+      "section": "Verse"
+    },
+    {
+      "id": "ywb-09",
+      "time": 29.0,
+      "chord": "Eb",
+      "section": "Verse"
+    },
+    {
+      "id": "ywb-10",
+      "time": 32.0,
+      "chord": "Gm7",
+      "section": "Verse"
+    },
+    {
+      "id": "ywb-11",
+      "time": 35.0,
+      "chord": "Cm7",
+      "section": "Verse"
+    },
+    {
+      "id": "ywb-12",
+      "time": 38.0,
+      "chord": "Bb",
+      "section": "Verse"
+    },
+    {
+      "id": "ywb-13",
+      "time": 41.0,
+      "chord": "Abmaj7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "ywb-14",
+      "time": 44.0,
+      "chord": "Bb",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "ywb-15",
+      "time": 47.0,
+      "chord": "Gm7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "ywb-16",
+      "time": 50.0,
+      "chord": "Cm7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "ywb-17",
+      "time": 53.0,
+      "chord": "Eb",
+      "section": "Chorus"
+    },
+    {
+      "id": "ywb-18",
+      "time": 56.0,
+      "chord": "Bb",
+      "section": "Chorus"
+    },
+    {
+      "id": "ywb-19",
+      "time": 59.0,
+      "chord": "Cm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "ywb-20",
+      "time": 62.0,
+      "chord": "Gm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "ywb-21",
+      "time": 65.0,
+      "chord": "Ab",
+      "section": "Chorus"
+    },
+    {
+      "id": "ywb-22",
+      "time": 68.0,
+      "chord": "Eb",
+      "section": "Chorus"
+    },
+    {
+      "id": "ywb-23",
+      "time": 71.0,
+      "chord": "Fm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "ywb-24",
+      "time": 74.0,
+      "chord": "Bb7",
+      "section": "Chorus"
+    },
+    {
+      "id": "ywb-25",
+      "time": 77.0,
+      "chord": "Abmaj7",
+      "section": "Chorus"
+    },
+    {
+      "id": "ywb-26",
+      "time": 80.0,
+      "chord": "Bb7",
+      "section": "Chorus"
+    },
+    {
+      "id": "ywb-27",
+      "time": 83.0,
+      "chord": "Eb",
+      "section": "Chorus"
+    },
+    {
+      "id": "ywb-28",
+      "time": 86.0,
+      "chord": "Eb",
+      "section": "Chorus"
+    }
+  ]
+}

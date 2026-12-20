@@ -1,0 +1,208 @@
+{
+  "id": "yoasobi-idol",
+  "title": "Idol (アイドル)",
+  "artist": "YOASOBI",
+  "genre": "J-Pop",
+  "youtubeVideoId": "ZRtdQ81jPUQ",
+  "durationSec": 226,
+  "bpm": 166,
+  "musicalKey": "C# Minor / E Major",
+  "difficulty": "HARD",
+  "playable": true,
+  "offsetMs": 0,
+  "description": "YOASOBI Idol 공식 MV 기반의 고속 J-Pop 보스곡 임시 차트입니다. A - B - G#m7 - C#m7 왕도 진행과 빠른 세븐스 코드 체인지가 이어집니다.",
+  "chords": [
+    {
+      "id": "idl-01",
+      "time": 4.2,
+      "chord": "A",
+      "section": "Intro"
+    },
+    {
+      "id": "idl-02",
+      "time": 5.28,
+      "chord": "B",
+      "section": "Intro"
+    },
+    {
+      "id": "idl-03",
+      "time": 6.37,
+      "chord": "G#m7",
+      "section": "Intro"
+    },
+    {
+      "id": "idl-04",
+      "time": 7.45,
+      "chord": "C#m7",
+      "section": "Intro"
+    },
+    {
+      "id": "idl-05",
+      "time": 8.54,
+      "chord": "A",
+      "section": "Verse"
+    },
+    {
+      "id": "idl-06",
+      "time": 9.62,
+      "chord": "B",
+      "section": "Verse"
+    },
+    {
+      "id": "idl-07",
+      "time": 10.71,
+      "chord": "G#m7",
+      "section": "Verse"
+    },
+    {
+      "id": "idl-08",
+      "time": 11.79,
+      "chord": "C#m7",
+      "section": "Verse"
+    },
+    {
+      "id": "idl-09",
+      "time": 12.87,
+      "chord": "F#m7",
+      "section": "Verse"
+    },
+    {
+      "id": "idl-10",
+      "time": 13.96,
+      "chord": "G#7",
+      "section": "Verse"
+    },
+    {
+      "id": "idl-11",
+      "time": 15.04,
+      "chord": "C#m7",
+      "section": "Verse"
+    },
+    {
+      "id": "idl-12",
+      "time": 16.13,
+      "chord": "E",
+      "section": "Verse"
+    },
+    {
+      "id": "idl-13",
+      "time": 17.21,
+      "chord": "Amaj7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "idl-14",
+      "time": 18.3,
+      "chord": "B",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "idl-15",
+      "time": 19.38,
+      "chord": "G#7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "idl-16",
+      "time": 20.47,
+      "chord": "C#m7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "idl-17",
+      "time": 21.55,
+      "chord": "F#m7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "idl-18",
+      "time": 22.63,
+      "chord": "G#m7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "idl-19",
+      "time": 23.72,
+      "chord": "A",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "idl-20",
+      "time": 24.8,
+      "chord": "B7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "idl-21",
+      "time": 25.89,
+      "chord": "A",
+      "section": "Chorus"
+    },
+    {
+      "id": "idl-22",
+      "time": 26.97,
+      "chord": "B",
+      "section": "Chorus"
+    },
+    {
+      "id": "idl-23",
+      "time": 28.06,
+      "chord": "G#m7",
+      "section": "Chorus"
+    },
+    {
+      "id": "idl-24",
+      "time": 29.14,
+      "chord": "C#m7",
+      "section": "Chorus"
+    },
+    {
+      "id": "idl-25",
+      "time": 30.22,
+      "chord": "F#m7",
+      "section": "Chorus"
+    },
+    {
+      "id": "idl-26",
+      "time": 31.31,
+      "chord": "G#7",
+      "section": "Chorus"
+    },
+    {
+      "id": "idl-27",
+      "time": 32.39,
+      "chord": "C#m7",
+      "section": "Chorus"
+    },
+    {
+      "id": "idl-28",
+      "time": 33.48,
+      "chord": "E7",
+      "section": "Chorus"
+    },
+    {
+      "id": "idl-29",
+      "time": 34.56,
+      "chord": "A",
+      "section": "Chorus"
+    },
+    {
+      "id": "idl-30",
+      "time": 35.65,
+      "chord": "B7",
+      "section": "Chorus"
+    },
+    {
+      "id": "idl-31",
+      "time": 36.73,
+      "chord": "G#7",
+      "section": "Chorus"
+    },
+    {
+      "id": "idl-32",
+      "time": 37.81,
+      "chord": "C#m7",
+      "section": "Chorus"
+    }
+  ]
+}

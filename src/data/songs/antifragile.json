@@ -1,0 +1,184 @@
+{
+  "id": "le-sserafim-antifragile",
+  "title": "ANTIFRAGILE",
+  "artist": "LE SSERAFIM (르세라핌)",
+  "genre": "K-Pop",
+  "youtubeVideoId": "pyf8cbqyfPs",
+  "durationSec": 212,
+  "bpm": 105,
+  "musicalKey": "Bb Minor",
+  "difficulty": "NORMAL",
+  "playable": true,
+  "offsetMs": 0,
+  "description": "르세라핌 ANTIFRAGILE 공식 MV 기반 임시 차트입니다. Bbm - Gb - Ebm - F7 중심의 라틴 레게톤 마이너 그루브를 연주합니다.",
+  "chords": [
+    {
+      "id": "afg-01",
+      "time": 4.6,
+      "chord": "Bbm",
+      "section": "Intro"
+    },
+    {
+      "id": "afg-02",
+      "time": 6.89,
+      "chord": "Gb",
+      "section": "Intro"
+    },
+    {
+      "id": "afg-03",
+      "time": 9.17,
+      "chord": "Ebm",
+      "section": "Intro"
+    },
+    {
+      "id": "afg-04",
+      "time": 11.46,
+      "chord": "F7",
+      "section": "Intro"
+    },
+    {
+      "id": "afg-05",
+      "time": 13.74,
+      "chord": "Bbm",
+      "section": "Verse"
+    },
+    {
+      "id": "afg-06",
+      "time": 16.03,
+      "chord": "Gb",
+      "section": "Verse"
+    },
+    {
+      "id": "afg-07",
+      "time": 18.31,
+      "chord": "Ebm",
+      "section": "Verse"
+    },
+    {
+      "id": "afg-08",
+      "time": 20.6,
+      "chord": "F7",
+      "section": "Verse"
+    },
+    {
+      "id": "afg-09",
+      "time": 22.89,
+      "chord": "Bbm7",
+      "section": "Verse"
+    },
+    {
+      "id": "afg-10",
+      "time": 25.17,
+      "chord": "Db",
+      "section": "Verse"
+    },
+    {
+      "id": "afg-11",
+      "time": 27.46,
+      "chord": "Gb",
+      "section": "Verse"
+    },
+    {
+      "id": "afg-12",
+      "time": 29.74,
+      "chord": "F7",
+      "section": "Verse"
+    },
+    {
+      "id": "afg-13",
+      "time": 32.03,
+      "chord": "Gb",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "afg-14",
+      "time": 34.31,
+      "chord": "Ab",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "afg-15",
+      "time": 36.6,
+      "chord": "Fm7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "afg-16",
+      "time": 38.89,
+      "chord": "Bbm7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "afg-17",
+      "time": 41.17,
+      "chord": "Bbm",
+      "section": "Chorus"
+    },
+    {
+      "id": "afg-18",
+      "time": 43.46,
+      "chord": "Gb",
+      "section": "Chorus"
+    },
+    {
+      "id": "afg-19",
+      "time": 45.74,
+      "chord": "Ebm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "afg-20",
+      "time": 48.03,
+      "chord": "F7",
+      "section": "Chorus"
+    },
+    {
+      "id": "afg-21",
+      "time": 50.31,
+      "chord": "Bbm",
+      "section": "Chorus"
+    },
+    {
+      "id": "afg-22",
+      "time": 52.6,
+      "chord": "Gb",
+      "section": "Chorus"
+    },
+    {
+      "id": "afg-23",
+      "time": 54.89,
+      "chord": "Ab",
+      "section": "Chorus"
+    },
+    {
+      "id": "afg-24",
+      "time": 57.17,
+      "chord": "F7",
+      "section": "Chorus"
+    },
+    {
+      "id": "afg-25",
+      "time": 59.46,
+      "chord": "Ebm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "afg-26",
+      "time": 61.74,
+      "chord": "F7",
+      "section": "Chorus"
+    },
+    {
+      "id": "afg-27",
+      "time": 64.03,
+      "chord": "Bbm",
+      "section": "Chorus"
+    },
+    {
+      "id": "afg-28",
+      "time": 66.31,
+      "chord": "Bbm",
+      "section": "Chorus"
+    }
+  ]
+}

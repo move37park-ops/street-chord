@@ -1,0 +1,208 @@
+{
+  "id": "qwer-tbh",
+  "title": "고민중독 (T.B.H)",
+  "artist": "QWER",
+  "genre": "K-Band",
+  "youtubeVideoId": "ImuWa3SJulY",
+  "durationSec": 195,
+  "bpm": 180,
+  "musicalKey": "Bb Major",
+  "difficulty": "HARD",
+  "playable": true,
+  "offsetMs": 0,
+  "description": "QWER 고민중독 공식 MV 기반의 빠른 밴드 템포 임시 차트입니다. Eb - F - Dm7 - Gm7 왕도 진행과 빠른 도미넌트 전환을 연습하기 좋습니다.",
+  "chords": [
+    {
+      "id": "tbh-01",
+      "time": 4.2,
+      "chord": "Eb",
+      "section": "Intro"
+    },
+    {
+      "id": "tbh-02",
+      "time": 5.53,
+      "chord": "F",
+      "section": "Intro"
+    },
+    {
+      "id": "tbh-03",
+      "time": 6.87,
+      "chord": "Dm7",
+      "section": "Intro"
+    },
+    {
+      "id": "tbh-04",
+      "time": 8.2,
+      "chord": "Gm7",
+      "section": "Intro"
+    },
+    {
+      "id": "tbh-05",
+      "time": 9.53,
+      "chord": "Cm7",
+      "section": "Intro"
+    },
+    {
+      "id": "tbh-06",
+      "time": 10.87,
+      "chord": "F7",
+      "section": "Intro"
+    },
+    {
+      "id": "tbh-07",
+      "time": 12.2,
+      "chord": "Bb",
+      "section": "Intro"
+    },
+    {
+      "id": "tbh-08",
+      "time": 13.53,
+      "chord": "Bb7",
+      "section": "Intro"
+    },
+    {
+      "id": "tbh-09",
+      "time": 14.87,
+      "chord": "Eb",
+      "section": "Verse"
+    },
+    {
+      "id": "tbh-10",
+      "time": 16.2,
+      "chord": "F",
+      "section": "Verse"
+    },
+    {
+      "id": "tbh-11",
+      "time": 17.53,
+      "chord": "Dm7",
+      "section": "Verse"
+    },
+    {
+      "id": "tbh-12",
+      "time": 18.87,
+      "chord": "Gm7",
+      "section": "Verse"
+    },
+    {
+      "id": "tbh-13",
+      "time": 20.2,
+      "chord": "Cm7",
+      "section": "Verse"
+    },
+    {
+      "id": "tbh-14",
+      "time": 21.53,
+      "chord": "F7",
+      "section": "Verse"
+    },
+    {
+      "id": "tbh-15",
+      "time": 22.87,
+      "chord": "Bb",
+      "section": "Verse"
+    },
+    {
+      "id": "tbh-16",
+      "time": 24.2,
+      "chord": "Dm7",
+      "section": "Verse"
+    },
+    {
+      "id": "tbh-17",
+      "time": 25.53,
+      "chord": "Eb",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "tbh-18",
+      "time": 26.87,
+      "chord": "F",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "tbh-19",
+      "time": 28.2,
+      "chord": "D7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "tbh-20",
+      "time": 29.53,
+      "chord": "Gm7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "tbh-21",
+      "time": 30.87,
+      "chord": "Cm7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "tbh-22",
+      "time": 32.2,
+      "chord": "Dm7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "tbh-23",
+      "time": 33.53,
+      "chord": "Eb",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "tbh-24",
+      "time": 34.87,
+      "chord": "F7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "tbh-25",
+      "time": 36.2,
+      "chord": "Eb",
+      "section": "Chorus"
+    },
+    {
+      "id": "tbh-26",
+      "time": 37.53,
+      "chord": "F",
+      "section": "Chorus"
+    },
+    {
+      "id": "tbh-27",
+      "time": 38.87,
+      "chord": "Dm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "tbh-28",
+      "time": 40.2,
+      "chord": "Gm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "tbh-29",
+      "time": 41.53,
+      "chord": "Cm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "tbh-30",
+      "time": 42.87,
+      "chord": "F7",
+      "section": "Chorus"
+    },
+    {
+      "id": "tbh-31",
+      "time": 44.2,
+      "chord": "Bb",
+      "section": "Chorus"
+    },
+    {
+      "id": "tbh-32",
+      "time": 45.53,
+      "chord": "Bb7",
+      "section": "Chorus"
+    }
+  ]
+}

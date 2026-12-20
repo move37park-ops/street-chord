@@ -1,0 +1,208 @@
+{
+  "id": "aespa-supernova",
+  "title": "Supernova",
+  "artist": "aespa (에스파)",
+  "genre": "K-Pop",
+  "youtubeVideoId": "phuiiNCxRMg",
+  "durationSec": 191,
+  "bpm": 120,
+  "musicalKey": "B Minor",
+  "difficulty": "HARD",
+  "playable": true,
+  "offsetMs": 0,
+  "description": "에스파 Supernova 공식 MV와 함께 연주하는 하이퍼팝 임시 차트입니다. Bm7 - Gmaj7 - Em7 - F#7 중심의 긴장감 있는 마이너 신스 진행을 담았습니다.",
+  "chords": [
+    {
+      "id": "sn-01",
+      "time": 4.5,
+      "chord": "Bm",
+      "section": "Intro"
+    },
+    {
+      "id": "sn-02",
+      "time": 6.0,
+      "chord": "G",
+      "section": "Intro"
+    },
+    {
+      "id": "sn-03",
+      "time": 7.5,
+      "chord": "Em",
+      "section": "Intro"
+    },
+    {
+      "id": "sn-04",
+      "time": 9.0,
+      "chord": "F#7",
+      "section": "Intro"
+    },
+    {
+      "id": "sn-05",
+      "time": 10.5,
+      "chord": "Bm7",
+      "section": "Verse"
+    },
+    {
+      "id": "sn-06",
+      "time": 12.0,
+      "chord": "A",
+      "section": "Verse"
+    },
+    {
+      "id": "sn-07",
+      "time": 13.5,
+      "chord": "Gmaj7",
+      "section": "Verse"
+    },
+    {
+      "id": "sn-08",
+      "time": 15.0,
+      "chord": "F#7",
+      "section": "Verse"
+    },
+    {
+      "id": "sn-09",
+      "time": 16.5,
+      "chord": "Bm7",
+      "section": "Verse"
+    },
+    {
+      "id": "sn-10",
+      "time": 18.0,
+      "chord": "A",
+      "section": "Verse"
+    },
+    {
+      "id": "sn-11",
+      "time": 19.5,
+      "chord": "Em7",
+      "section": "Verse"
+    },
+    {
+      "id": "sn-12",
+      "time": 21.0,
+      "chord": "F#7",
+      "section": "Verse"
+    },
+    {
+      "id": "sn-13",
+      "time": 22.5,
+      "chord": "Gmaj7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "sn-14",
+      "time": 24.0,
+      "chord": "A",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "sn-15",
+      "time": 25.5,
+      "chord": "Bm7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "sn-16",
+      "time": 27.0,
+      "chord": "F#m7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "sn-17",
+      "time": 28.5,
+      "chord": "Gmaj7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "sn-18",
+      "time": 30.0,
+      "chord": "Em7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "sn-19",
+      "time": 31.5,
+      "chord": "F#7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "sn-20",
+      "time": 33.0,
+      "chord": "F#7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "sn-21",
+      "time": 34.5,
+      "chord": "Bm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "sn-22",
+      "time": 36.0,
+      "chord": "Gmaj7",
+      "section": "Chorus"
+    },
+    {
+      "id": "sn-23",
+      "time": 37.5,
+      "chord": "Em7",
+      "section": "Chorus"
+    },
+    {
+      "id": "sn-24",
+      "time": 39.0,
+      "chord": "F#7",
+      "section": "Chorus"
+    },
+    {
+      "id": "sn-25",
+      "time": 40.5,
+      "chord": "Bm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "sn-26",
+      "time": 42.0,
+      "chord": "Gmaj7",
+      "section": "Chorus"
+    },
+    {
+      "id": "sn-27",
+      "time": 43.5,
+      "chord": "A",
+      "section": "Chorus"
+    },
+    {
+      "id": "sn-28",
+      "time": 45.0,
+      "chord": "F#7",
+      "section": "Chorus"
+    },
+    {
+      "id": "sn-29",
+      "time": 46.5,
+      "chord": "Em7",
+      "section": "Bridge"
+    },
+    {
+      "id": "sn-30",
+      "time": 48.0,
+      "chord": "F#m7",
+      "section": "Bridge"
+    },
+    {
+      "id": "sn-31",
+      "time": 49.5,
+      "chord": "Gmaj7",
+      "section": "Bridge"
+    },
+    {
+      "id": "sn-32",
+      "time": 51.0,
+      "chord": "F#7",
+      "section": "Bridge"
+    }
+  ]
+}

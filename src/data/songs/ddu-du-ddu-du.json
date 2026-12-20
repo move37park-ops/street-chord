@@ -1,0 +1,184 @@
+{
+  "id": "blackpink-ddu-du-ddu-du",
+  "title": "뚜두뚜두 (DDU-DU DDU-DU)",
+  "artist": "BLACKPINK (블랙핑크)",
+  "genre": "K-Pop",
+  "youtubeVideoId": "IHNzOHi8sJs",
+  "durationSec": 216,
+  "bpm": 140,
+  "musicalKey": "E Minor",
+  "difficulty": "NORMAL",
+  "playable": true,
+  "offsetMs": 0,
+  "description": "블랙핑크 뚜두뚜두 공식 MV 기반 임시 차트입니다. Em - C - Am - B7 중심의 강렬한 트랩 팝 마이너 코드 진행으로 구성했습니다.",
+  "chords": [
+    {
+      "id": "bp4-01",
+      "time": 4.5,
+      "chord": "Em",
+      "section": "Intro"
+    },
+    {
+      "id": "bp4-02",
+      "time": 6.21,
+      "chord": "C",
+      "section": "Intro"
+    },
+    {
+      "id": "bp4-03",
+      "time": 7.93,
+      "chord": "Am",
+      "section": "Intro"
+    },
+    {
+      "id": "bp4-04",
+      "time": 9.64,
+      "chord": "B7",
+      "section": "Intro"
+    },
+    {
+      "id": "bp4-05",
+      "time": 11.36,
+      "chord": "Em",
+      "section": "Verse"
+    },
+    {
+      "id": "bp4-06",
+      "time": 13.07,
+      "chord": "D",
+      "section": "Verse"
+    },
+    {
+      "id": "bp4-07",
+      "time": 14.79,
+      "chord": "C",
+      "section": "Verse"
+    },
+    {
+      "id": "bp4-08",
+      "time": 16.5,
+      "chord": "B7",
+      "section": "Verse"
+    },
+    {
+      "id": "bp4-09",
+      "time": 18.21,
+      "chord": "Em",
+      "section": "Verse"
+    },
+    {
+      "id": "bp4-10",
+      "time": 19.93,
+      "chord": "D",
+      "section": "Verse"
+    },
+    {
+      "id": "bp4-11",
+      "time": 21.64,
+      "chord": "Am7",
+      "section": "Verse"
+    },
+    {
+      "id": "bp4-12",
+      "time": 23.36,
+      "chord": "B7",
+      "section": "Verse"
+    },
+    {
+      "id": "bp4-13",
+      "time": 25.07,
+      "chord": "C",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "bp4-14",
+      "time": 26.79,
+      "chord": "D",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "bp4-15",
+      "time": 28.5,
+      "chord": "Bm7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "bp4-16",
+      "time": 30.21,
+      "chord": "Em",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "bp4-17",
+      "time": 31.93,
+      "chord": "Em",
+      "section": "Chorus"
+    },
+    {
+      "id": "bp4-18",
+      "time": 33.64,
+      "chord": "C",
+      "section": "Chorus"
+    },
+    {
+      "id": "bp4-19",
+      "time": 35.36,
+      "chord": "Am",
+      "section": "Chorus"
+    },
+    {
+      "id": "bp4-20",
+      "time": 37.07,
+      "chord": "B7",
+      "section": "Chorus"
+    },
+    {
+      "id": "bp4-21",
+      "time": 38.79,
+      "chord": "Em",
+      "section": "Chorus"
+    },
+    {
+      "id": "bp4-22",
+      "time": 40.5,
+      "chord": "C",
+      "section": "Chorus"
+    },
+    {
+      "id": "bp4-23",
+      "time": 42.21,
+      "chord": "D",
+      "section": "Chorus"
+    },
+    {
+      "id": "bp4-24",
+      "time": 43.93,
+      "chord": "B7",
+      "section": "Chorus"
+    },
+    {
+      "id": "bp4-25",
+      "time": 45.64,
+      "chord": "C",
+      "section": "Chorus"
+    },
+    {
+      "id": "bp4-26",
+      "time": 47.36,
+      "chord": "B7",
+      "section": "Chorus"
+    },
+    {
+      "id": "bp4-27",
+      "time": 49.07,
+      "chord": "Em",
+      "section": "Chorus"
+    },
+    {
+      "id": "bp4-28",
+      "time": 50.79,
+      "chord": "Em",
+      "section": "Chorus"
+    }
+  ]
+}

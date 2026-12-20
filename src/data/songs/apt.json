@@ -1,0 +1,184 @@
+{
+  "id": "rose-apt",
+  "title": "APT.",
+  "artist": "ROSÉ & Bruno Mars",
+  "genre": "K-Pop",
+  "youtubeVideoId": "ekr2nIex040",
+  "durationSec": 173,
+  "bpm": 149,
+  "musicalKey": "C Minor / Eb Major",
+  "difficulty": "EASY",
+  "playable": true,
+  "offsetMs": 0,
+  "description": "ROSÉ & Bruno Mars의 APT. 공식 MV 기반 임시 차트입니다. Cm - Ab - Bb - G와 Eb - Bb - Cm - Ab 중심의 직관적인 트라이어드 리듬으로 구성했습니다.",
+  "chords": [
+    {
+      "id": "apt-01",
+      "time": 4.8,
+      "chord": "Cm",
+      "section": "Intro"
+    },
+    {
+      "id": "apt-02",
+      "time": 6.41,
+      "chord": "Ab",
+      "section": "Intro"
+    },
+    {
+      "id": "apt-03",
+      "time": 8.02,
+      "chord": "Bb",
+      "section": "Intro"
+    },
+    {
+      "id": "apt-04",
+      "time": 9.63,
+      "chord": "G",
+      "section": "Intro"
+    },
+    {
+      "id": "apt-05",
+      "time": 11.24,
+      "chord": "Cm",
+      "section": "Verse"
+    },
+    {
+      "id": "apt-06",
+      "time": 12.85,
+      "chord": "Ab",
+      "section": "Verse"
+    },
+    {
+      "id": "apt-07",
+      "time": 14.46,
+      "chord": "Bb",
+      "section": "Verse"
+    },
+    {
+      "id": "apt-08",
+      "time": 16.08,
+      "chord": "G",
+      "section": "Verse"
+    },
+    {
+      "id": "apt-09",
+      "time": 17.69,
+      "chord": "Cm",
+      "section": "Verse"
+    },
+    {
+      "id": "apt-10",
+      "time": 19.3,
+      "chord": "Ab",
+      "section": "Verse"
+    },
+    {
+      "id": "apt-11",
+      "time": 20.91,
+      "chord": "Bb",
+      "section": "Verse"
+    },
+    {
+      "id": "apt-12",
+      "time": 22.52,
+      "chord": "G",
+      "section": "Verse"
+    },
+    {
+      "id": "apt-13",
+      "time": 24.13,
+      "chord": "Ab",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "apt-14",
+      "time": 25.74,
+      "chord": "Bb",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "apt-15",
+      "time": 27.35,
+      "chord": "Cm",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "apt-16",
+      "time": 28.96,
+      "chord": "Gm",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "apt-17",
+      "time": 30.57,
+      "chord": "Eb",
+      "section": "Chorus"
+    },
+    {
+      "id": "apt-18",
+      "time": 32.18,
+      "chord": "Bb",
+      "section": "Chorus"
+    },
+    {
+      "id": "apt-19",
+      "time": 33.79,
+      "chord": "Cm",
+      "section": "Chorus"
+    },
+    {
+      "id": "apt-20",
+      "time": 35.4,
+      "chord": "Ab",
+      "section": "Chorus"
+    },
+    {
+      "id": "apt-21",
+      "time": 37.01,
+      "chord": "Eb",
+      "section": "Chorus"
+    },
+    {
+      "id": "apt-22",
+      "time": 38.63,
+      "chord": "Bb",
+      "section": "Chorus"
+    },
+    {
+      "id": "apt-23",
+      "time": 40.24,
+      "chord": "Cm",
+      "section": "Chorus"
+    },
+    {
+      "id": "apt-24",
+      "time": 41.85,
+      "chord": "Ab",
+      "section": "Chorus"
+    },
+    {
+      "id": "apt-25",
+      "time": 43.46,
+      "chord": "Cm",
+      "section": "Chorus"
+    },
+    {
+      "id": "apt-26",
+      "time": 45.07,
+      "chord": "Ab",
+      "section": "Chorus"
+    },
+    {
+      "id": "apt-27",
+      "time": 46.68,
+      "chord": "Bb",
+      "section": "Chorus"
+    },
+    {
+      "id": "apt-28",
+      "time": 48.29,
+      "chord": "G",
+      "section": "Chorus"
+    }
+  ]
+}

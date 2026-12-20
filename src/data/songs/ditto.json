@@ -1,0 +1,184 @@
+{
+  "id": "newjeans-ditto",
+  "title": "Ditto",
+  "artist": "NewJeans (뉴진스)",
+  "genre": "K-Pop",
+  "youtubeVideoId": "pSUydWEqKwE",
+  "durationSec": 333,
+  "bpm": 134,
+  "musicalKey": "A Major / F# Minor",
+  "difficulty": "EASY",
+  "playable": true,
+  "offsetMs": 0,
+  "description": "뉴진스 Ditto 공식 MV(side A) 기반 임시 차트입니다. Bm7 - E7 - Amaj7 - F#m7의 부드러운 투파이브원 루프로 리듬 감각을 익힐 수 있습니다.",
+  "chords": [
+    {
+      "id": "dt-01",
+      "time": 5.2,
+      "chord": "Bm7",
+      "section": "Intro"
+    },
+    {
+      "id": "dt-02",
+      "time": 6.99,
+      "chord": "E7",
+      "section": "Intro"
+    },
+    {
+      "id": "dt-03",
+      "time": 8.78,
+      "chord": "Amaj7",
+      "section": "Intro"
+    },
+    {
+      "id": "dt-04",
+      "time": 10.57,
+      "chord": "F#m7",
+      "section": "Intro"
+    },
+    {
+      "id": "dt-05",
+      "time": 12.36,
+      "chord": "Bm7",
+      "section": "Verse"
+    },
+    {
+      "id": "dt-06",
+      "time": 14.16,
+      "chord": "E7",
+      "section": "Verse"
+    },
+    {
+      "id": "dt-07",
+      "time": 15.95,
+      "chord": "Amaj7",
+      "section": "Verse"
+    },
+    {
+      "id": "dt-08",
+      "time": 17.74,
+      "chord": "F#m7",
+      "section": "Verse"
+    },
+    {
+      "id": "dt-09",
+      "time": 19.53,
+      "chord": "Bm7",
+      "section": "Verse"
+    },
+    {
+      "id": "dt-10",
+      "time": 21.32,
+      "chord": "E7",
+      "section": "Verse"
+    },
+    {
+      "id": "dt-11",
+      "time": 23.11,
+      "chord": "Amaj7",
+      "section": "Verse"
+    },
+    {
+      "id": "dt-12",
+      "time": 24.9,
+      "chord": "F#m7",
+      "section": "Verse"
+    },
+    {
+      "id": "dt-13",
+      "time": 26.69,
+      "chord": "Dmaj7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "dt-14",
+      "time": 28.48,
+      "chord": "E",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "dt-15",
+      "time": 30.27,
+      "chord": "C#m7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "dt-16",
+      "time": 32.07,
+      "chord": "F#m7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "dt-17",
+      "time": 33.86,
+      "chord": "Bm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dt-18",
+      "time": 35.65,
+      "chord": "E7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dt-19",
+      "time": 37.44,
+      "chord": "Amaj7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dt-20",
+      "time": 39.23,
+      "chord": "F#m7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dt-21",
+      "time": 41.02,
+      "chord": "Bm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dt-22",
+      "time": 42.81,
+      "chord": "E7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dt-23",
+      "time": 44.6,
+      "chord": "Amaj7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dt-24",
+      "time": 46.39,
+      "chord": "A",
+      "section": "Chorus"
+    },
+    {
+      "id": "dt-25",
+      "time": 48.19,
+      "chord": "Dmaj7",
+      "section": "Outro"
+    },
+    {
+      "id": "dt-26",
+      "time": 49.98,
+      "chord": "E7",
+      "section": "Outro"
+    },
+    {
+      "id": "dt-27",
+      "time": 51.77,
+      "chord": "Amaj7",
+      "section": "Outro"
+    },
+    {
+      "id": "dt-28",
+      "time": 53.56,
+      "chord": "F#m7",
+      "section": "Outro"
+    }
+  ]
+}

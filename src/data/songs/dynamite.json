@@ -1,0 +1,184 @@
+{
+  "id": "bts-dynamite",
+  "title": "Dynamite",
+  "artist": "BTS (방탄소년단)",
+  "genre": "K-Pop",
+  "youtubeVideoId": "gdZLi9oWNZg",
+  "durationSec": 223,
+  "bpm": 114,
+  "musicalKey": "E Major / C# Minor",
+  "difficulty": "EASY",
+  "playable": true,
+  "offsetMs": 0,
+  "description": "방탄소년단 Dynamite 공식 MV 기반의 디스코 팝 임시 차트입니다. C#m7 - F#m7 - B7 - E의 4코드 반복 진행으로 신나게 연주할 수 있습니다.",
+  "chords": [
+    {
+      "id": "dyn-01",
+      "time": 4.8,
+      "chord": "C#m7",
+      "section": "Intro"
+    },
+    {
+      "id": "dyn-02",
+      "time": 6.91,
+      "chord": "F#m7",
+      "section": "Intro"
+    },
+    {
+      "id": "dyn-03",
+      "time": 9.01,
+      "chord": "B7",
+      "section": "Intro"
+    },
+    {
+      "id": "dyn-04",
+      "time": 11.12,
+      "chord": "E",
+      "section": "Intro"
+    },
+    {
+      "id": "dyn-05",
+      "time": 13.22,
+      "chord": "C#m7",
+      "section": "Verse"
+    },
+    {
+      "id": "dyn-06",
+      "time": 15.33,
+      "chord": "F#m7",
+      "section": "Verse"
+    },
+    {
+      "id": "dyn-07",
+      "time": 17.43,
+      "chord": "B7",
+      "section": "Verse"
+    },
+    {
+      "id": "dyn-08",
+      "time": 19.54,
+      "chord": "E",
+      "section": "Verse"
+    },
+    {
+      "id": "dyn-09",
+      "time": 21.64,
+      "chord": "C#m7",
+      "section": "Verse"
+    },
+    {
+      "id": "dyn-10",
+      "time": 23.75,
+      "chord": "F#m7",
+      "section": "Verse"
+    },
+    {
+      "id": "dyn-11",
+      "time": 25.85,
+      "chord": "B7",
+      "section": "Verse"
+    },
+    {
+      "id": "dyn-12",
+      "time": 27.96,
+      "chord": "E",
+      "section": "Verse"
+    },
+    {
+      "id": "dyn-13",
+      "time": 30.06,
+      "chord": "A",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "dyn-14",
+      "time": 32.17,
+      "chord": "B",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "dyn-15",
+      "time": 34.27,
+      "chord": "G#m7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "dyn-16",
+      "time": 36.38,
+      "chord": "C#m7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "dyn-17",
+      "time": 38.48,
+      "chord": "C#m7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dyn-18",
+      "time": 40.59,
+      "chord": "F#m7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dyn-19",
+      "time": 42.69,
+      "chord": "B7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dyn-20",
+      "time": 44.8,
+      "chord": "E",
+      "section": "Chorus"
+    },
+    {
+      "id": "dyn-21",
+      "time": 46.91,
+      "chord": "C#m7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dyn-22",
+      "time": 49.01,
+      "chord": "F#m7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dyn-23",
+      "time": 51.12,
+      "chord": "B7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dyn-24",
+      "time": 53.22,
+      "chord": "E",
+      "section": "Chorus"
+    },
+    {
+      "id": "dyn-25",
+      "time": 55.33,
+      "chord": "A",
+      "section": "Chorus"
+    },
+    {
+      "id": "dyn-26",
+      "time": 57.43,
+      "chord": "B7",
+      "section": "Chorus"
+    },
+    {
+      "id": "dyn-27",
+      "time": 59.54,
+      "chord": "E",
+      "section": "Chorus"
+    },
+    {
+      "id": "dyn-28",
+      "time": 61.64,
+      "chord": "E",
+      "section": "Chorus"
+    }
+  ]
+}

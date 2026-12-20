@@ -1,0 +1,184 @@
+{
+  "id": "bts-spring-day",
+  "title": "봄날 (Spring Day)",
+  "artist": "BTS (방탄소년단)",
+  "genre": "K-Ballad",
+  "youtubeVideoId": "xEeFrLSkMm8",
+  "durationSec": 329,
+  "bpm": 107,
+  "musicalKey": "Eb Major",
+  "difficulty": "EASY",
+  "playable": true,
+  "offsetMs": 0,
+  "description": "방탄소년단 봄날 공식 MV 기반 발라드 팝 임시 차트입니다. Eb - Bb - Cm - Ab의 서정적인 4코드 진행을 안정적인 템포로 즐길 수 있습니다.",
+  "chords": [
+    {
+      "id": "spd-01",
+      "time": 5.0,
+      "chord": "Eb",
+      "section": "Intro"
+    },
+    {
+      "id": "spd-02",
+      "time": 7.24,
+      "chord": "Bb",
+      "section": "Intro"
+    },
+    {
+      "id": "spd-03",
+      "time": 9.49,
+      "chord": "Cm",
+      "section": "Intro"
+    },
+    {
+      "id": "spd-04",
+      "time": 11.73,
+      "chord": "Ab",
+      "section": "Intro"
+    },
+    {
+      "id": "spd-05",
+      "time": 13.97,
+      "chord": "Eb",
+      "section": "Verse"
+    },
+    {
+      "id": "spd-06",
+      "time": 16.21,
+      "chord": "Gm",
+      "section": "Verse"
+    },
+    {
+      "id": "spd-07",
+      "time": 18.46,
+      "chord": "Cm",
+      "section": "Verse"
+    },
+    {
+      "id": "spd-08",
+      "time": 20.7,
+      "chord": "Ab",
+      "section": "Verse"
+    },
+    {
+      "id": "spd-09",
+      "time": 22.94,
+      "chord": "Eb",
+      "section": "Verse"
+    },
+    {
+      "id": "spd-10",
+      "time": 25.19,
+      "chord": "Bb",
+      "section": "Verse"
+    },
+    {
+      "id": "spd-11",
+      "time": 27.43,
+      "chord": "Cm",
+      "section": "Verse"
+    },
+    {
+      "id": "spd-12",
+      "time": 29.67,
+      "chord": "Ab",
+      "section": "Verse"
+    },
+    {
+      "id": "spd-13",
+      "time": 31.92,
+      "chord": "Fm7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "spd-14",
+      "time": 34.16,
+      "chord": "Gm7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "spd-15",
+      "time": 36.4,
+      "chord": "Ab",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "spd-16",
+      "time": 38.64,
+      "chord": "Bb",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "spd-17",
+      "time": 40.89,
+      "chord": "Eb",
+      "section": "Chorus"
+    },
+    {
+      "id": "spd-18",
+      "time": 43.13,
+      "chord": "Bb",
+      "section": "Chorus"
+    },
+    {
+      "id": "spd-19",
+      "time": 45.37,
+      "chord": "Cm",
+      "section": "Chorus"
+    },
+    {
+      "id": "spd-20",
+      "time": 47.62,
+      "chord": "Ab",
+      "section": "Chorus"
+    },
+    {
+      "id": "spd-21",
+      "time": 49.86,
+      "chord": "Eb",
+      "section": "Chorus"
+    },
+    {
+      "id": "spd-22",
+      "time": 52.1,
+      "chord": "Bb",
+      "section": "Chorus"
+    },
+    {
+      "id": "spd-23",
+      "time": 54.35,
+      "chord": "Cm",
+      "section": "Chorus"
+    },
+    {
+      "id": "spd-24",
+      "time": 56.59,
+      "chord": "Ab",
+      "section": "Chorus"
+    },
+    {
+      "id": "spd-25",
+      "time": 58.83,
+      "chord": "Ab",
+      "section": "Outro"
+    },
+    {
+      "id": "spd-26",
+      "time": 61.07,
+      "chord": "Bb",
+      "section": "Outro"
+    },
+    {
+      "id": "spd-27",
+      "time": 63.32,
+      "chord": "Eb",
+      "section": "Outro"
+    },
+    {
+      "id": "spd-28",
+      "time": 65.56,
+      "chord": "Eb",
+      "section": "Outro"
+    }
+  ]
+}

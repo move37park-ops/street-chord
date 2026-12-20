@@ -1,0 +1,160 @@
+{
+  "id": "iu-love-wins-all",
+  "title": "Love wins all",
+  "artist": "IU (아이유)",
+  "genre": "K-Ballad",
+  "youtubeVideoId": "JleoAppaxi0",
+  "durationSec": 323,
+  "bpm": 75,
+  "musicalKey": "C Major",
+  "difficulty": "EASY",
+  "playable": true,
+  "offsetMs": 0,
+  "description": "아이유 Love wins all 공식 MV 기반 발라드 임시 차트입니다. 여유로운 75 BPM에서 C - G - Am7 - F 중심의 따뜻한 피아노 반주를 연주할 수 있습니다.",
+  "chords": [
+    {
+      "id": "lwa-01",
+      "time": 5.5,
+      "chord": "C",
+      "section": "Intro"
+    },
+    {
+      "id": "lwa-02",
+      "time": 8.7,
+      "chord": "G",
+      "section": "Intro"
+    },
+    {
+      "id": "lwa-03",
+      "time": 11.9,
+      "chord": "Am7",
+      "section": "Intro"
+    },
+    {
+      "id": "lwa-04",
+      "time": 15.1,
+      "chord": "Em7",
+      "section": "Intro"
+    },
+    {
+      "id": "lwa-05",
+      "time": 18.3,
+      "chord": "F",
+      "section": "Verse"
+    },
+    {
+      "id": "lwa-06",
+      "time": 21.5,
+      "chord": "C",
+      "section": "Verse"
+    },
+    {
+      "id": "lwa-07",
+      "time": 24.7,
+      "chord": "Dm7",
+      "section": "Verse"
+    },
+    {
+      "id": "lwa-08",
+      "time": 27.9,
+      "chord": "G7",
+      "section": "Verse"
+    },
+    {
+      "id": "lwa-09",
+      "time": 31.1,
+      "chord": "C",
+      "section": "Verse"
+    },
+    {
+      "id": "lwa-10",
+      "time": 34.3,
+      "chord": "G",
+      "section": "Verse"
+    },
+    {
+      "id": "lwa-11",
+      "time": 37.5,
+      "chord": "Am7",
+      "section": "Verse"
+    },
+    {
+      "id": "lwa-12",
+      "time": 40.7,
+      "chord": "Em7",
+      "section": "Verse"
+    },
+    {
+      "id": "lwa-13",
+      "time": 43.9,
+      "chord": "Fmaj7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "lwa-14",
+      "time": 47.1,
+      "chord": "G",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "lwa-15",
+      "time": 50.3,
+      "chord": "Em7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "lwa-16",
+      "time": 53.5,
+      "chord": "Am7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "lwa-17",
+      "time": 56.7,
+      "chord": "F",
+      "section": "Chorus"
+    },
+    {
+      "id": "lwa-18",
+      "time": 59.9,
+      "chord": "G",
+      "section": "Chorus"
+    },
+    {
+      "id": "lwa-19",
+      "time": 63.1,
+      "chord": "C",
+      "section": "Chorus"
+    },
+    {
+      "id": "lwa-20",
+      "time": 66.3,
+      "chord": "Am7",
+      "section": "Chorus"
+    },
+    {
+      "id": "lwa-21",
+      "time": 69.5,
+      "chord": "Dm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "lwa-22",
+      "time": 72.7,
+      "chord": "G7",
+      "section": "Chorus"
+    },
+    {
+      "id": "lwa-23",
+      "time": 75.9,
+      "chord": "C",
+      "section": "Chorus"
+    },
+    {
+      "id": "lwa-24",
+      "time": 79.1,
+      "chord": "C",
+      "section": "Chorus"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "taeyeon-to-x",
+  "title": "To. X",
+  "artist": "TAEYEON (태연)",
+  "genre": "K-R&B",
+  "youtubeVideoId": "5_n6t9G2TUQ",
+  "durationSec": 189,
+  "bpm": 105,
+  "musicalKey": "G Minor",
+  "difficulty": "NORMAL",
+  "playable": true,
+  "offsetMs": 0,
+  "description": "태연 To. X 공식 MV 기반의 R&B 임시 차트입니다. Ebmaj7 - Dm7 - Cm7 - Gm7 중심의 세련된 마이너 7화음 보이싱을 연습할 수 있습니다.",
+  "chords": [
+    {
+      "id": "tox-01",
+      "time": 4.6,
+      "chord": "Ebmaj7",
+      "section": "Intro"
+    },
+    {
+      "id": "tox-02",
+      "time": 6.89,
+      "chord": "Dm7",
+      "section": "Intro"
+    },
+    {
+      "id": "tox-03",
+      "time": 9.17,
+      "chord": "Cm7",
+      "section": "Intro"
+    },
+    {
+      "id": "tox-04",
+      "time": 11.46,
+      "chord": "Gm7",
+      "section": "Intro"
+    },
+    {
+      "id": "tox-05",
+      "time": 13.74,
+      "chord": "Ebmaj7",
+      "section": "Verse"
+    },
+    {
+      "id": "tox-06",
+      "time": 16.03,
+      "chord": "Dm7",
+      "section": "Verse"
+    },
+    {
+      "id": "tox-07",
+      "time": 18.31,
+      "chord": "Cm7",
+      "section": "Verse"
+    },
+    {
+      "id": "tox-08",
+      "time": 20.6,
+      "chord": "Gm7",
+      "section": "Verse"
+    },
+    {
+      "id": "tox-09",
+      "time": 22.89,
+      "chord": "Ebmaj7",
+      "section": "Verse"
+    },
+    {
+      "id": "tox-10",
+      "time": 25.17,
+      "chord": "F",
+      "section": "Verse"
+    },
+    {
+      "id": "tox-11",
+      "time": 27.46,
+      "chord": "Gm7",
+      "section": "Verse"
+    },
+    {
+      "id": "tox-12",
+      "time": 29.74,
+      "chord": "D7",
+      "section": "Verse"
+    },
+    {
+      "id": "tox-13",
+      "time": 32.03,
+      "chord": "Cm7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "tox-14",
+      "time": 34.31,
+      "chord": "F7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "tox-15",
+      "time": 36.6,
+      "chord": "Bbmaj7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "tox-16",
+      "time": 38.89,
+      "chord": "Ebmaj7",
+      "section": "Pre-Chorus"
+    },
+    {
+      "id": "tox-17",
+      "time": 41.17,
+      "chord": "Ebmaj7",
+      "section": "Chorus"
+    },
+    {
+      "id": "tox-18",
+      "time": 43.46,
+      "chord": "Dm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "tox-19",
+      "time": 45.74,
+      "chord": "Cm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "tox-20",
+      "time": 48.03,
+      "chord": "Gm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "tox-21",
+      "time": 50.31,
+      "chord": "Cm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "tox-22",
+      "time": 52.6,
+      "chord": "D7",
+      "section": "Chorus"
+    },
+    {
+      "id": "tox-23",
+      "time": 54.89,
+      "chord": "Gm7",
+      "section": "Chorus"
+    },
+    {
+      "id": "tox-24",
+      "time": 57.17,
+      "chord": "G7",
+      "section": "Chorus"
+    },
+    {
+      "id": "tox-25",
+      "time": 59.46,
+      "chord": "Cm7",
+      "section": "Bridge"
+    },
+    {
+      "id": "tox-26",
+      "time": 61.74,
+      "chord": "Dm7",
+      "section": "Bridge"
+    },
+    {
+      "id": "tox-27",
+      "time": 64.03,
+      "chord": "Ebmaj7",
+      "section": "Bridge"
+    },
+    {
+      "id": "tox-28",
+      "time": 66.31,
+      "chord": "D7",
+      "section": "Bridge"
+    }
+  ]
+}
