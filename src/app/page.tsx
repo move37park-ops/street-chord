@@ -64,7 +64,7 @@ export default function HomePage() {
                   className="inline-flex items-center gap-2 border-2 border-[#302e42] bg-[#12131b]/90 px-4 py-3 text-sm font-bold text-zinc-300 transition-colors hover:border-violet-400/60 hover:text-zinc-100"
                 >
                   <Wrench className="h-4 w-4 text-violet-300" aria-hidden="true" />
-                  <span>나만의 코드 만들기</span>
+                  <span>차트 제작 · 공유</span>
                 </Link>
               </div>
             </div>
@@ -220,9 +220,10 @@ export default function HomePage() {
                 <Wrench className="h-4 w-4" aria-hidden="true" />
               </div>
               <div>
-                <h2 className="text-sm font-bold text-zinc-100">나만의 코드 차트 제작</h2>
+                <h2 className="text-sm font-bold text-zinc-100">차트 제작 및 공유</h2>
                 <p className="mt-1 text-xs leading-relaxed text-zinc-400">
-                  YouTube MV에 맞춰 직접 코드를 기록하고 플레이 가능한 곡을 만들 수 있습니다.
+                  YouTube MV에 맞춰 직접 코드 차트를 만들고 JSON으로 공유해 함께 플레이할 수
+                  있습니다.
                 </p>
               </div>
             </div>

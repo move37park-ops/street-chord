@@ -356,8 +356,8 @@ function ChartEditorWorkspace({
             코드 타임라인 에디터
           </h1>
           <p className="mt-1 text-xs text-[#9990ad] sm:text-sm">
-            YouTube MV를 재생하며 MIDI 키보드로 코드를 기록하세요. 빠른 팔레트나 자동 기록 기능으로
-            나만의 코드 타임라인을 만들 수 있습니다.
+            YouTube MV를 재생하며 MIDI 키보드나 팔레트로 코드 차트를 제작하고, JSON으로 내보내
+            다른 사용자와 공유할 수 있습니다.
           </p>
         </div>
 
