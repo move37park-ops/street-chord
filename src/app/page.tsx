@@ -38,9 +38,10 @@ export default function HomePage() {
                 <span className="text-cyan-300">연주하세요</span>
               </h1>
 
-              <p className="mt-4 max-w-lg text-sm leading-relaxed text-zinc-300 sm:text-base">
-                YouTube MV에 맞춰 다가오는 코드를 실제 MIDI 키보드로 연주해 보세요.
-                입력한 코드 구성음과 타이밍을 실시간으로 판정합니다.
+              <p className="break-keep mt-4 max-w-xl text-sm leading-relaxed text-zinc-300 sm:text-base">
+                좋아하는 아티스트의 MV를 보며 직접 연주하는 새로운 경험을 시작해 보세요.
+                실제 MIDI 키보드로 다가오는 코드에 맞춰 건반을 누르고, 정확한 타이밍으로
+                나만의 플레이를 완성해 보세요!
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-3">
