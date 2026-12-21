@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowRight, Piano, Play, Wrench } from 'lucide-react';
+import { ArrowRight, Layers, Piano, Play, Sliders, Wrench } from 'lucide-react';
 import { TopNav } from '@/components/layout/TopNav';
 import { LandingCityBackdrop } from '@/components/home/LandingCityBackdrop';
 import { BUILTIN_SONGS, formatDuration, getYouTubeThumbnailUrl } from '@/data/songs';
@@ -26,15 +26,21 @@ export default function HomePage() {
 
           <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 lg:grid-cols-12 lg:py-16">
             <div className="lg:col-span-6">
-              <h1 className="font-display break-keep text-3xl font-bold leading-snug tracking-tight text-zinc-100 sm:text-5xl">
-                MV를 보며
+              <div className="inline-flex items-center gap-2 border-2 border-violet-400/40 bg-[#14151d]/90 px-3 py-1 text-xs font-bold text-zinc-200 shadow-[2px_2px_0_#050608]">
+                <span className="h-2 w-2 bg-violet-400" aria-hidden="true" />
+                <span className="font-display">PC WEB · MIDI RHYTHM</span>
+              </div>
+
+              <h1 className="font-display break-keep mt-5 text-3xl font-bold leading-snug tracking-tight text-zinc-100 sm:text-5xl">
+                좋아하는 MV를 보며
                 <br />
                 <span className="text-violet-300">실제 코드로</span>{' '}
                 <span className="text-cyan-300">연주하세요</span>
               </h1>
 
-              <p className="mt-4 max-w-md text-sm leading-relaxed text-zinc-300 sm:text-base">
-                YouTube MV에 맞춰 다가오는 코드를 MIDI 키보드로 연주하는 PC 웹 리듬 게임입니다.
+              <p className="mt-4 max-w-lg text-sm leading-relaxed text-zinc-300 sm:text-base">
+                YouTube MV 재생에 맞춰 다가오는 코드를 실제 MIDI 키보드로 연주합니다.
+                악기가 없어도 PC 키보드로 바로 플레이할 수 있습니다.
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-3">
@@ -43,21 +49,21 @@ export default function HomePage() {
                   className="pixel-btn inline-flex items-center gap-2 bg-zinc-100 px-5 py-3 text-sm font-bold text-[#0c0d10] hover:bg-violet-200"
                 >
                   <Play className="h-4 w-4 fill-current" aria-hidden="true" />
-                  <span>곡 선택하기</span>
+                  <span>곡 라이브러리</span>
                 </Link>
                 <Link
                   href="/midi-setup"
                   className="pixel-btn inline-flex items-center gap-2 bg-[#171922]/95 px-5 py-3 text-sm font-bold text-zinc-100 hover:bg-[#222433]"
                 >
                   <Piano className="h-4 w-4 text-emerald-300" aria-hidden="true" />
-                  <span>MIDI 연결</span>
+                  <span>MIDI 연결 및 테스트</span>
                 </Link>
                 <Link
                   href="/editor"
                   className="inline-flex items-center gap-2 border-2 border-[#302e42] bg-[#12131b]/90 px-4 py-3 text-sm font-bold text-zinc-300 transition-colors hover:border-violet-400/60 hover:text-zinc-100"
                 >
                   <Wrench className="h-4 w-4 text-violet-300" aria-hidden="true" />
-                  <span>에디터</span>
+                  <span>코드 에디터</span>
                 </Link>
               </div>
             </div>
@@ -180,42 +186,67 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Compact 3-Step Strip */}
-        <section aria-label="플레이 방법" className="border-b-2 border-[#1d1f28] bg-[#101217]/80">
-          <div className="mx-auto grid max-w-7xl divide-y divide-[#1f222d] px-4 sm:px-6 md:grid-cols-3 md:divide-x md:divide-y-0">
-            <div className="flex items-center gap-3 py-4 md:pr-6">
-              <span className="font-mono-code text-xs font-bold text-emerald-300">01</span>
-              <span className="text-sm font-bold text-zinc-100">입력 연결</span>
-              <span className="text-xs text-zinc-400">USB MIDI 또는 PC 키보드</span>
+        {/* Key Features - Balanced Compact 3-Card Row */}
+        <section aria-label="핵심 특징" className="mx-auto max-w-7xl px-4 pt-10 sm:px-6">
+          <div className="grid gap-4 md:grid-cols-3">
+            <div className="pixel-panel flex items-start gap-3.5 p-4">
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center border-2 border-emerald-400/50 bg-emerald-400/10 text-emerald-300">
+                <Sliders className="h-4 w-4" aria-hidden="true" />
+              </div>
+              <div>
+                <h2 className="text-sm font-bold text-zinc-100">MIDI &amp; PC 키보드 지원</h2>
+                <p className="mt-1 text-xs leading-relaxed text-zinc-400">
+                  USB MIDI 키보드를 바로 연결하거나 PC 키보드(A~&apos;)로 바로 연주합니다.
+                </p>
+              </div>
             </div>
-            <div className="flex items-center gap-3 py-4 md:px-6">
-              <span className="font-mono-code text-xs font-bold text-violet-300">02</span>
-              <span className="text-sm font-bold text-zinc-100">곡 선택</span>
-              <span className="text-xs text-zinc-400">공식 MV {BUILTIN_SONGS.length}곡 수록</span>
+
+            <div className="pixel-panel flex items-start gap-3.5 p-4">
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center border-2 border-violet-400/55 bg-violet-400/10 text-violet-300">
+                <Layers className="h-4 w-4" aria-hidden="true" />
+              </div>
+              <div>
+                <h2 className="text-sm font-bold text-zinc-100">옥타브·전위 자유 판정</h2>
+                <p className="mt-1 text-xs leading-relaxed text-zinc-400">
+                  어떤 옥타브나 자리바꿈으로 눌러도 코드 구성음이 일치하면 인정됩니다.
+                </p>
+              </div>
             </div>
-            <div className="flex items-center gap-3 py-4 md:pl-6">
-              <span className="font-mono-code text-xs font-bold text-cyan-300">03</span>
-              <span className="text-sm font-bold text-zinc-100">코드 연주</span>
-              <span className="text-xs text-zinc-400">판정선에 맞춰 입력</span>
+
+            <div className="pixel-panel flex items-start gap-3.5 p-4">
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center border-2 border-cyan-400/50 bg-cyan-400/10 text-cyan-300">
+                <Wrench className="h-4 w-4" aria-hidden="true" />
+              </div>
+              <div>
+                <h2 className="text-sm font-bold text-zinc-100">직접 만드는 코드 차트</h2>
+                <p className="mt-1 text-xs leading-relaxed text-zinc-400">
+                  에디터에서 원하는 YouTube MV에 코드를 기록해 바로 플레이할 수 있습니다.
+                </p>
+              </div>
             </div>
           </div>
         </section>
 
         {/* Curated Songs */}
         <section className="mx-auto max-w-7xl px-4 pb-16 pt-10 sm:px-6">
-          <div className="flex items-center justify-between gap-4">
-            <h2 className="font-display flex items-center gap-2.5 text-lg font-bold text-zinc-100">
-              <span className="h-2.5 w-2.5 bg-violet-400" aria-hidden="true" />
-              <span>수록곡</span>
-              <span className="font-mono-code text-xs font-normal text-zinc-400">
-                {BUILTIN_SONGS.length}
-              </span>
-            </h2>
+          <div className="flex items-end justify-between gap-4">
+            <div>
+              <h2 className="font-display flex items-center gap-2.5 text-lg font-bold text-zinc-100">
+                <span className="h-2.5 w-2.5 bg-violet-400" aria-hidden="true" />
+                <span>수록곡</span>
+                <span className="font-mono-code border border-zinc-700 bg-[#14161b] px-1.5 py-0.5 text-[11px] font-normal text-zinc-300">
+                  {BUILTIN_SONGS.length}곡
+                </span>
+              </h2>
+              <p className="mt-1 text-sm text-zinc-400">
+                K-Pop, 밴드, 발라드, J-Pop 공식 MV로 바로 연주할 수 있습니다.
+              </p>
+            </div>
             <Link
               href="/songs"
               className="inline-flex shrink-0 items-center gap-1 text-sm font-bold text-zinc-200 hover:text-violet-300"
             >
-              <span>전체 보기</span>
+              <span>전체 {BUILTIN_SONGS.length}곡 보기</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>

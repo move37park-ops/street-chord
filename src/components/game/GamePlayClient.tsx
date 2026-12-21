@@ -671,9 +671,12 @@ function GamePlayStage({ song }: { song: Song }) {
           <div className="pixel-panel w-full max-w-lg overflow-hidden text-center">
             <div className="anomaly-stripe h-2 w-full" aria-hidden="true" />
             <div className="p-6">
+              <p className="font-display text-xs font-bold uppercase tracking-widest text-violet-300">
+                READY
+              </p>
               <h2
                 id="stage-ready-title"
-                className="font-display text-2xl font-bold text-[#ebe7f5]"
+                className="font-display mt-2 text-2xl font-bold text-[#ebe7f5]"
               >
                 {song.title}
               </h2>
@@ -741,7 +744,8 @@ function GamePlayStage({ song }: { song: Song }) {
               </button>
 
               <p className="mt-3 text-[11px] text-[#9990ad]">
-                하단 건반의 파란 표시가 다음 코드 구성음입니다.
+                하단 건반의 파란 표시가 다음 코드 구성음입니다. 옥타브와 전위는 자유롭게 연주할 수
+                있습니다.
               </p>
             </div>
           </div>
@@ -762,6 +766,9 @@ function GamePlayStage({ song }: { song: Song }) {
               <h2 id="paused-title" className="font-display text-2xl font-bold text-[#ebe7f5]">
                 PAUSED
               </h2>
+              <p className="mt-1 text-xs text-[#9990ad]">
+                현재 시점에 영상과 코드가 멈춰 있습니다.
+              </p>
 
               <div className="mt-5 flex flex-col gap-2.5">
                 <button

@@ -353,10 +353,11 @@ function ChartEditorWorkspace({
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="font-display text-2xl font-bold text-[#ebe7f5] sm:text-3xl">
-            코드 에디터
+            코드 타임라인 에디터
           </h1>
           <p className="mt-1 text-xs text-[#9990ad] sm:text-sm">
-            영상을 재생하며 코드를 기록하고 로컬 저장 또는 JSON으로 내보냅니다.
+            YouTube MV를 재생하며 MIDI나 팔레트로 코드를 찍고, 바로 테스트하거나 JSON으로 내보낼
+            수 있습니다.
           </p>
         </div>
 

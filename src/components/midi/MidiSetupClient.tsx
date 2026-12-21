@@ -102,14 +102,19 @@ export function MidiSetupClient() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <h1 className="font-display text-3xl font-bold text-[#ebe7f5]">MIDI 연결 및 테스트</h1>
+        <div>
+          <h1 className="font-display text-3xl font-bold text-[#ebe7f5]">MIDI 연결 및 테스트</h1>
+          <p className="mt-1.5 text-sm text-[#9990ad]">
+            USB MIDI 키보드를 연결하거나 PC 가상 키보드로 코드 인식을 확인하세요.
+          </p>
+        </div>
 
         <Link
           href="/songs"
           className="pixel-btn inline-flex items-center gap-2 bg-cyan-400 px-5 py-2.5 text-sm font-bold text-[#0d0b14] hover:bg-cyan-300"
         >
           <Play className="h-4 w-4 fill-current" aria-hidden="true" />
-          <span>곡 목록</span>
+          <span>곡 라이브러리</span>
         </Link>
       </div>
 
@@ -396,6 +401,9 @@ export function MidiSetupClient() {
                 <h2 className="font-display text-sm font-bold text-[#ebe7f5]">
                   코드 인식 체크 (C → G → Am → F)
                 </h2>
+                <p className="mt-0.5 text-xs text-[#9990ad]">
+                  순서대로 코드를 입력해 정상 인식되는지 확인합니다.
+                </p>
               </div>
 
               <button

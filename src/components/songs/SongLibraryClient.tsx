@@ -66,14 +66,19 @@ export function SongLibraryClient() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <h1 className="font-display text-3xl font-bold text-[#ebe7f5]">곡 라이브러리</h1>
+        <div>
+          <h1 className="font-display text-3xl font-bold text-[#ebe7f5]">곡 라이브러리</h1>
+          <p className="mt-1.5 text-sm text-[#9990ad]">
+            원하는 곡을 골라 코드 구성을 확인하고 바로 연주해 보세요.
+          </p>
+        </div>
 
         <Link
           href="/editor"
           className="pixel-btn inline-flex items-center gap-2 bg-pink-500/20 px-4 py-2.5 text-sm font-bold text-pink-200 hover:bg-pink-500/30"
         >
           <Plus className="h-4 w-4" aria-hidden="true" />
-          <span>곡 추가</span>
+          <span>새 곡 추가</span>
         </Link>
       </div>
 
@@ -137,7 +142,7 @@ export function SongLibraryClient() {
       </div>
 
       <p className="mt-4 text-xs text-[#9990ad]" aria-live="polite">
-        {filteredSongs.length}곡
+        총 {filteredSongs.length}곡
       </p>
 
       {filteredSongs.length === 0 ? (
@@ -243,7 +248,7 @@ export function SongLibraryClient() {
                       href={`/songs/${song.id}`}
                       className="flex-1 border-2 border-[#3f3657] bg-[#110e1a] px-3 py-2 text-center text-xs font-bold text-[#c5bdd6] transition-colors hover:border-violet-400 hover:text-white"
                     >
-                      상세
+                      곡 상세
                     </Link>
                     <Link
                       href={`/play/${song.id}`}
