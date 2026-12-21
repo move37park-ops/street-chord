@@ -353,11 +353,11 @@ function ChartEditorWorkspace({
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="font-display text-2xl font-bold text-[#ebe7f5] sm:text-3xl">
-            코드 타임라인 에디터
+            코드 에디터
           </h1>
           <p className="mt-1 text-xs text-[#9990ad] sm:text-sm">
-            YouTube MV를 재생하며 MIDI 키보드나 팔레트로 코드 차트를 제작하고, JSON으로 내보내
-            다른 사용자와 공유할 수 있습니다.
+            YouTube MV를 재생하며 MIDI 키보드나 팔레트로 코드와 타이밍을 기록하고, 로컬 저장이나
+            JSON 내보내기를 할 수 있습니다.
           </p>
         </div>
 

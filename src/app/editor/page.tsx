@@ -4,8 +4,8 @@ import { TopNav } from '@/components/layout/TopNav';
 import { ChartEditorClient } from '@/components/editor/ChartEditorClient';
 
 export const metadata: Metadata = {
-  title: '코드 매핑 에디터 | StreetChord',
-  description: 'YouTube MV에 맞춰 코드 타임라인을 생성·편집하고 JSON으로 내보내는 개발자 도구',
+  title: '코드 에디터 | StreetChord',
+  description: 'YouTube MV에 맞춰 코드와 타이밍을 기록·편집하고 JSON으로 내보내는 에디터',
 };
 
 export default function EditorPage() {
