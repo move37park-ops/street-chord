@@ -24,9 +24,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'StreetChord | 3D 초현대 아포칼립스 MIDI 리듬 게임',
-  description:
-    'K-Pop MV와 함께 3D 초현대 폐허 도시 도로를 질주하며 실제 MIDI 키보드로 코드를 연주하는 픽셀 음악 리듬 게임',
+  title: 'StreetChord — MIDI 리듬 게임',
+  description: 'YouTube MV에 맞춰 실제 MIDI 키보드로 코드를 연주하는 PC 웹 리듬 게임',
 };
 
 export const viewport: Viewport = {

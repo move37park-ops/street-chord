@@ -211,10 +211,9 @@ export function SongDetailClient({ songId }: { songId: string }) {
           <div className="pixel-panel-violet overflow-hidden">
             <div className="anomaly-stripe h-1.5 w-full" aria-hidden="true" />
             <div className="p-5">
-              <h2 className="font-display text-lg font-bold text-[#ebe7f5]">MISSION LAUNCH</h2>
-              <p className="mt-1 text-xs leading-relaxed text-[#a59cb8]">
-                고정 주행 속도(3.5초 사전 출현) 및 단일 판정 기준(PERFECT ±120ms / GOOD ±260ms)으로
-                진행됩니다. 옥타브와 전위는 자유로우며 코드 구성음이 정확히 일치해야 합니다.
+              <h2 className="font-display text-lg font-bold text-[#ebe7f5]">플레이</h2>
+              <p className="font-mono-code mt-1 text-xs text-[#a59cb8]">
+                PERFECT ±120ms · GOOD ±260ms · 옥타브/전위 자유
               </p>
 
               <div className="mt-4 flex flex-col gap-2.5">
@@ -223,7 +222,7 @@ export function SongDetailClient({ songId }: { songId: string }) {
                   className="pixel-btn inline-flex w-full items-center justify-center gap-2 bg-cyan-400 px-5 py-3.5 text-sm font-bold text-[#0d0b14] hover:bg-cyan-300"
                 >
                   <Play className="h-4 w-4 fill-current" aria-hidden="true" />
-                  <span>3D 초현대 폐허 도로 플레이 시작</span>
+                  <span>플레이 시작</span>
                 </Link>
 
                 <Link
@@ -231,7 +230,7 @@ export function SongDetailClient({ songId }: { songId: string }) {
                   className="inline-flex w-full items-center justify-center gap-2 border-2 border-[#3f3657] bg-[#110e1a] px-4 py-2.5 text-xs font-bold text-[#c5bdd6] transition-colors hover:border-pink-400 hover:text-white"
                 >
                   <Wrench className="h-3.5 w-3.5 text-pink-400" aria-hidden="true" />
-                  <span>코드 에디터에서 타임라인 보기 / 수정</span>
+                  <span>에디터에서 수정</span>
                 </Link>
               </div>
 
@@ -241,7 +240,7 @@ export function SongDetailClient({ songId }: { songId: string }) {
                     <Trophy className="h-5 w-5 text-violet-300" aria-hidden="true" />
                     <div>
                       <p className="font-display text-xs font-bold text-violet-200">
-                        BEST // RANK {bestRecord.rank}
+                        최고 기록 · RANK {bestRecord.rank}
                       </p>
                       <p className="font-mono-code text-xs text-[#c5bdd6]">
                         코드 정확도 {bestRecord.bestChordAccuracy}% · 최대 콤보 {bestRecord.maxCombo}
@@ -258,7 +257,7 @@ export function SongDetailClient({ songId }: { songId: string }) {
 
           <div className="pixel-panel p-5">
             <div className="flex items-center justify-between gap-2">
-              <h2 className="font-display text-sm font-bold text-[#ebe7f5]">입력 장치 빠른 확인</h2>
+              <h2 className="font-display text-sm font-bold text-[#ebe7f5]">입력 확인</h2>
               <Link
                 href="/midi-setup"
                 className="inline-flex items-center gap-1 text-xs font-bold text-violet-300 hover:text-violet-200"
@@ -299,7 +298,7 @@ export function SongDetailClient({ songId }: { songId: string }) {
 
             <div className="mt-4">
               <div className="flex items-center justify-between text-xs">
-                <span className="text-[#9990ad]">이 곡의 코드 미리 연습하기 (클릭)</span>
+                <span className="text-[#9990ad]">코드 미리 연습</span>
                 <span className="font-mono-code font-bold text-teal-300">
                   인식됨: {detectedChord ? detectedChord.symbol : '—'}
                 </span>
@@ -364,7 +363,7 @@ export function SongDetailClient({ songId }: { songId: string }) {
       <section className="pixel-panel mt-8 p-5">
         <div className="flex items-center justify-between">
           <h2 className="font-display text-base font-bold text-[#ebe7f5]">
-            코드 타임라인 미리보기 ({song.chords.length}개)
+            코드 타임라인 ({song.chords.length})
           </h2>
           <span className="font-mono-code text-xs text-[#9990ad]">
             오프셋: {song.offsetMs >= 0 ? `+${song.offsetMs}` : song.offsetMs}ms

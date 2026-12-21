@@ -102,24 +102,14 @@ export function MidiSetupClient() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <p className="font-display text-xs font-bold uppercase tracking-wider text-violet-300">
-            HARDWARE TERMINAL // INPUT CHECK
-          </p>
-          <h1 className="font-display mt-1 text-3xl font-bold text-[#ebe7f5]">
-            MIDI 연결 및 입력 테스트
-          </h1>
-          <p className="mt-1.5 text-sm text-[#9990ad]">
-            실제 MIDI 키보드를 연결하거나 PC 키보드 가상 입력 모드로 코드 인식을 사전에 점검하세요.
-          </p>
-        </div>
+        <h1 className="font-display text-3xl font-bold text-[#ebe7f5]">MIDI 연결 및 테스트</h1>
 
         <Link
           href="/songs"
           className="pixel-btn inline-flex items-center gap-2 bg-cyan-400 px-5 py-2.5 text-sm font-bold text-[#0d0b14] hover:bg-cyan-300"
         >
           <Play className="h-4 w-4 fill-current" aria-hidden="true" />
-          <span>곡 선택하러 가기</span>
+          <span>곡 목록</span>
         </Link>
       </div>
 
@@ -192,7 +182,7 @@ export function MidiSetupClient() {
                 onClick={() => void connectMidi()}
                 className="pixel-btn flex-1 bg-teal-300 px-4 py-2.5 text-xs font-bold text-[#0d0b14] hover:bg-teal-200 disabled:cursor-not-allowed disabled:opacity-40"
               >
-                MIDI 장치 탐색 및 연결
+                MIDI 연결
               </button>
               <button
                 type="button"
@@ -404,11 +394,8 @@ export function MidiSetupClient() {
             <div className="flex items-center justify-between">
               <div>
                 <h2 className="font-display text-sm font-bold text-[#ebe7f5]">
-                  4코드 인식 체크 (C → G → Am → F)
+                  코드 인식 체크 (C → G → Am → F)
                 </h2>
-                <p className="mt-0.5 text-xs text-[#9990ad]">
-                  아래 순서대로 코드를 정확히 입력하면 다음 단계로 넘어갑니다.
-                </p>
               </div>
 
               <button

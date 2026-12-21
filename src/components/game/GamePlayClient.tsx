@@ -579,7 +579,7 @@ function GamePlayStage({ song }: { song: Song }) {
           {nextTarget ? (
             <div className="w-36 border-2 border-pink-400/80 bg-[#191124]/92 px-3 py-2.5 text-right shadow-[4px_4px_0_#06050a] sm:w-44">
               <p className="font-display text-[10px] font-bold uppercase tracking-wider text-pink-300">
-                NEXT SIGNAL
+                NEXT
               </p>
               <p className="font-mono-code mt-0.5 text-2xl font-bold text-[#ebe7f5]">
                 {nextTarget.chord}
@@ -671,12 +671,9 @@ function GamePlayStage({ song }: { song: Song }) {
           <div className="pixel-panel w-full max-w-lg overflow-hidden text-center">
             <div className="anomaly-stripe h-2 w-full" aria-hidden="true" />
             <div className="p-6">
-              <p className="font-display text-xs font-bold uppercase tracking-widest text-violet-300">
-                HYPER-RUIN HIGHWAY // READY
-              </p>
               <h2
                 id="stage-ready-title"
-                className="font-display mt-2 text-2xl font-bold text-[#ebe7f5]"
+                className="font-display text-2xl font-bold text-[#ebe7f5]"
               >
                 {song.title}
               </h2>
@@ -744,8 +741,7 @@ function GamePlayStage({ song }: { song: Song }) {
               </button>
 
               <p className="mt-3 text-[11px] text-[#9990ad]">
-                하단 건반에 다음 코드 구성음이 시안 컬러로 안내됩니다. 옥타브와 전위는 자유롭게
-                연주할 수 있습니다.
+                하단 건반의 파란 표시가 다음 코드 구성음입니다.
               </p>
             </div>
           </div>
@@ -766,9 +762,6 @@ function GamePlayStage({ song }: { song: Song }) {
               <h2 id="paused-title" className="font-display text-2xl font-bold text-[#ebe7f5]">
                 PAUSED
               </h2>
-              <p className="mt-1 text-xs text-[#9990ad]">
-                영상과 3D 초현대 도시 도로의 코드 위치가 현재 시점에 고정되었습니다.
-              </p>
 
               <div className="mt-5 flex flex-col gap-2.5">
                 <button
@@ -810,7 +803,7 @@ function GamePlayStage({ song }: { song: Song }) {
           <div className="w-full max-w-md border-2 border-rose-500 bg-[#18101c] p-6 text-center shadow-[6px_6px_0_#06050a]">
             <AlertTriangle className="mx-auto h-8 w-8 text-rose-400" aria-hidden="true" />
             <h2 className="font-display mt-3 text-xl font-bold text-[#ebe7f5]">
-              SIGNAL ERROR
+              재생 오류
             </h2>
             <p className="mt-2 text-sm text-rose-200">
               {errorMessage ?? '영상을 불러오는 중 문제가 발생했습니다.'}

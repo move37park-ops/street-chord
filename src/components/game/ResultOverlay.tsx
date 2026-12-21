@@ -45,7 +45,7 @@ export function ResultOverlay({ song, summary, isNewBest, onReplay }: ResultOver
         <div className="flex flex-wrap items-center justify-between gap-4 border-b-2 border-[#332b47] bg-[#13101d] px-6 py-5">
           <div>
             <p className="font-display text-xs font-bold uppercase tracking-wider text-violet-300">
-              SIGNAL LOG // PERFORMANCE RESULT
+              RESULT
             </p>
             <h1 id="result-heading" className="font-display mt-1 text-2xl font-bold text-[#ebe7f5]">
               {song.title}{' '}
@@ -148,7 +148,7 @@ export function ResultOverlay({ song, summary, isNewBest, onReplay }: ResultOver
 
           <div className="mt-5">
             <h2 className="font-display text-xs font-bold uppercase tracking-wider text-[#9990ad]">
-              코드별 판정 상세 내역
+              판정 내역
             </h2>
             <div className="mt-2 max-h-52 overflow-y-auto border-2 border-[#332b47] [scrollbar-gutter:stable]">
               <table className="w-full border-collapse text-left text-xs">

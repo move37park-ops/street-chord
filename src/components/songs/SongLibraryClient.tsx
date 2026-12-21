@@ -66,22 +66,14 @@ export function SongLibraryClient() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <p className="font-display text-xs font-bold uppercase tracking-wider text-violet-300">
-            TRACK ARCHIVE // LIBRARY
-          </p>
-          <h1 className="font-display mt-1 text-3xl font-bold text-[#ebe7f5]">곡 라이브러리</h1>
-          <p className="mt-1.5 text-sm text-[#9990ad]">
-            코드 진행과 타이밍이 매핑된 StreetChord 지원 곡 목록입니다. 원하는 곡을 선택해 연주하세요.
-          </p>
-        </div>
+        <h1 className="font-display text-3xl font-bold text-[#ebe7f5]">곡 라이브러리</h1>
 
         <Link
           href="/editor"
           className="pixel-btn inline-flex items-center gap-2 bg-pink-500/20 px-4 py-2.5 text-sm font-bold text-pink-200 hover:bg-pink-500/30"
         >
           <Plus className="h-4 w-4" aria-hidden="true" />
-          <span>새 곡 코드 매핑하기</span>
+          <span>곡 추가</span>
         </Link>
       </div>
 
@@ -145,7 +137,7 @@ export function SongLibraryClient() {
       </div>
 
       <p className="mt-4 text-xs text-[#9990ad]" aria-live="polite">
-        총 {filteredSongs.length}곡 표시 중
+        {filteredSongs.length}곡
       </p>
 
       {filteredSongs.length === 0 ? (
@@ -251,14 +243,14 @@ export function SongLibraryClient() {
                       href={`/songs/${song.id}`}
                       className="flex-1 border-2 border-[#3f3657] bg-[#110e1a] px-3 py-2 text-center text-xs font-bold text-[#c5bdd6] transition-colors hover:border-violet-400 hover:text-white"
                     >
-                      곡 상세 정보
+                      상세
                     </Link>
                     <Link
                       href={`/play/${song.id}`}
                       className="pixel-btn inline-flex flex-1 items-center justify-center gap-1.5 bg-cyan-400 px-3 py-2 text-xs font-bold text-[#0d0b14] hover:bg-cyan-300"
                     >
                       <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
-                      <span>연주 시작</span>
+                      <span>플레이</span>
                     </Link>
                     {song.isLocalCustom ? (
                       <button
