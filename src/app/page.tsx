@@ -39,9 +39,9 @@ export default function HomePage() {
               </h1>
 
               <p className="break-keep mt-4 max-w-xl text-sm leading-relaxed text-zinc-300 sm:text-base">
-                좋아하는 아티스트의 MV를 보며 직접 연주하는 새로운 경험을 시작해 보세요.
-                실제 MIDI 키보드로 다가오는 코드에 맞춰 건반을 누르고, 정확한 타이밍으로
-                나만의 플레이를 완성해 보세요!
+                좋아하는 YouTube MV를 재생하고 MIDI 키보드를 연결해 보세요. 화면 위 3D 도로를
+                따라 다가오는 코드를 음악의 흐름과 타이밍에 맞춰 직접 연주하며, 익숙한 노래를
+                새로운 리듬 게임으로 즐겨보세요!
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-3">
