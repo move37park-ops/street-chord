@@ -28,19 +28,19 @@ export default function HomePage() {
             <div className="lg:col-span-6">
               <div className="inline-flex items-center gap-2 border-2 border-violet-400/40 bg-[#14151d]/90 px-3 py-1 text-xs font-bold text-zinc-200 shadow-[2px_2px_0_#050608]">
                 <span className="h-2 w-2 bg-violet-400" aria-hidden="true" />
-                <span className="font-display">PC WEB · MIDI RHYTHM</span>
+                <span className="font-display">PC WEB · MIDI RHYTHM GAME</span>
               </div>
 
               <h1 className="font-display break-keep mt-5 text-3xl font-bold leading-snug tracking-tight text-zinc-100 sm:text-5xl">
                 좋아하는 MV를 보며
                 <br />
-                <span className="text-violet-300">실제 코드로</span>{' '}
+                <span className="text-violet-300">직접 코드로</span>{' '}
                 <span className="text-cyan-300">연주하세요</span>
               </h1>
 
               <p className="mt-4 max-w-lg text-sm leading-relaxed text-zinc-300 sm:text-base">
-                YouTube MV 재생에 맞춰 다가오는 코드를 실제 MIDI 키보드로 연주합니다.
-                악기가 없어도 PC 키보드로 바로 플레이할 수 있습니다.
+                YouTube MV에 맞춰 다가오는 코드를 실제 MIDI 키보드로 연주해 보세요.
+                입력한 코드 구성음과 타이밍을 실시간으로 판정합니다.
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-3">
@@ -49,7 +49,7 @@ export default function HomePage() {
                   className="pixel-btn inline-flex items-center gap-2 bg-zinc-100 px-5 py-3 text-sm font-bold text-[#0c0d10] hover:bg-violet-200"
                 >
                   <Play className="h-4 w-4 fill-current" aria-hidden="true" />
-                  <span>곡 라이브러리</span>
+                  <span>곡 라이브러리 둘러보기</span>
                 </Link>
                 <Link
                   href="/midi-setup"
@@ -63,7 +63,7 @@ export default function HomePage() {
                   className="inline-flex items-center gap-2 border-2 border-[#302e42] bg-[#12131b]/90 px-4 py-3 text-sm font-bold text-zinc-300 transition-colors hover:border-violet-400/60 hover:text-zinc-100"
                 >
                   <Wrench className="h-4 w-4 text-violet-300" aria-hidden="true" />
-                  <span>코드 에디터</span>
+                  <span>나만의 코드 만들기</span>
                 </Link>
               </div>
             </div>
@@ -194,9 +194,10 @@ export default function HomePage() {
                 <Sliders className="h-4 w-4" aria-hidden="true" />
               </div>
               <div>
-                <h2 className="text-sm font-bold text-zinc-100">MIDI &amp; PC 키보드 지원</h2>
+                <h2 className="text-sm font-bold text-zinc-100">MIDI 키보드 연주</h2>
                 <p className="mt-1 text-xs leading-relaxed text-zinc-400">
-                  USB MIDI 키보드를 바로 연결하거나 PC 키보드(A~&apos;)로 바로 연주합니다.
+                  USB MIDI 키보드를 연결해 건반으로 연주하세요. 입력한 모든 음을 실시간으로
+                  인식합니다.
                 </p>
               </div>
             </div>
@@ -206,9 +207,9 @@ export default function HomePage() {
                 <Layers className="h-4 w-4" aria-hidden="true" />
               </div>
               <div>
-                <h2 className="text-sm font-bold text-zinc-100">옥타브·전위 자유 판정</h2>
+                <h2 className="text-sm font-bold text-zinc-100">자유로운 옥타브·전위 판정</h2>
                 <p className="mt-1 text-xs leading-relaxed text-zinc-400">
-                  어떤 옥타브나 자리바꿈으로 눌러도 코드 구성음이 일치하면 인정됩니다.
+                  옥타브나 자리바꿈이 달라도 코드 구성음만 정확하면 정답으로 인정됩니다.
                 </p>
               </div>
             </div>
@@ -218,9 +219,9 @@ export default function HomePage() {
                 <Wrench className="h-4 w-4" aria-hidden="true" />
               </div>
               <div>
-                <h2 className="text-sm font-bold text-zinc-100">직접 만드는 코드 차트</h2>
+                <h2 className="text-sm font-bold text-zinc-100">나만의 코드 차트 제작</h2>
                 <p className="mt-1 text-xs leading-relaxed text-zinc-400">
-                  에디터에서 원하는 YouTube MV에 코드를 기록해 바로 플레이할 수 있습니다.
+                  YouTube MV에 맞춰 직접 코드를 기록하고 플레이 가능한 곡을 만들 수 있습니다.
                 </p>
               </div>
             </div>
@@ -239,14 +240,14 @@ export default function HomePage() {
                 </span>
               </h2>
               <p className="mt-1 text-sm text-zinc-400">
-                K-Pop, 밴드, 발라드, J-Pop 공식 MV로 바로 연주할 수 있습니다.
+                K-Pop부터 밴드, 발라드, J-Pop까지 공식 MV에 맞춰 코드를 연주해 보세요.
               </p>
             </div>
             <Link
               href="/songs"
               className="inline-flex shrink-0 items-center gap-1 text-sm font-bold text-zinc-200 hover:text-violet-300"
             >
-              <span>전체 {BUILTIN_SONGS.length}곡 보기</span>
+              <span>전체 곡 보기</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>

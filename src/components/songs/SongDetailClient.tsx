@@ -213,10 +213,10 @@ export function SongDetailClient({ songId }: { songId: string }) {
             <div className="p-5">
               <h2 className="font-display text-lg font-bold text-[#ebe7f5]">플레이 준비</h2>
               <p className="mt-1 text-xs leading-relaxed text-[#a59cb8]">
-                다가오는 코드가 판정선에 닿을 때 건반을 연주하세요.
+                MIDI 키보드를 연결한 뒤, 다가오는 코드가 판정선에 도달하면 구성음을 연주하세요.
               </p>
               <p className="font-mono-code mt-1 text-[11px] text-[#9990ad]">
-                PERFECT ±120ms · GOOD ±260ms · 옥타브/전위 자유
+                PERFECT ±120ms · GOOD ±260ms · 옥타브·전위 무관
               </p>
 
               <div className="mt-4 flex flex-col gap-2.5">
@@ -233,7 +233,7 @@ export function SongDetailClient({ songId }: { songId: string }) {
                   className="inline-flex w-full items-center justify-center gap-2 border-2 border-[#3f3657] bg-[#110e1a] px-4 py-2.5 text-xs font-bold text-[#c5bdd6] transition-colors hover:border-pink-400 hover:text-white"
                 >
                   <Wrench className="h-3.5 w-3.5 text-pink-400" aria-hidden="true" />
-                  <span>에디터에서 타임라인 수정</span>
+                  <span>코드 타임라인 편집</span>
                 </Link>
               </div>
 
@@ -260,13 +260,13 @@ export function SongDetailClient({ songId }: { songId: string }) {
 
           <div className="pixel-panel p-5">
             <div className="flex items-center justify-between gap-2">
-              <h2 className="font-display text-sm font-bold text-[#ebe7f5]">입력 확인</h2>
+              <h2 className="font-display text-sm font-bold text-[#ebe7f5]">MIDI 연결 상태</h2>
               <Link
                 href="/midi-setup"
                 className="inline-flex items-center gap-1 text-xs font-bold text-violet-300 hover:text-violet-200"
               >
                 <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>상세 설정</span>
+                <span>MIDI 연결 및 설정</span>
               </Link>
             </div>
 
@@ -279,8 +279,8 @@ export function SongDetailClient({ songId }: { songId: string }) {
                 <Piano className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>
                   {midiStatus === 'connected' && selectedDevice
-                    ? `연결됨: ${selectedDevice.name}`
-                    : 'MIDI 키보드 연결'}
+                    ? `MIDI 연결됨: ${selectedDevice.name}`
+                    : 'MIDI 키보드 연결하기'}
                 </span>
               </button>
 
@@ -295,13 +295,13 @@ export function SongDetailClient({ songId }: { songId: string }) {
                 }`}
               >
                 <Keyboard className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>PC 키보드 입력 {inputMode === 'keyboard' ? 'ON' : 'OFF'}</span>
+                <span>PC 키보드 {inputMode === 'keyboard' ? 'ON' : 'OFF'}</span>
               </button>
             </div>
 
             <div className="mt-4">
               <div className="flex items-center justify-between text-xs">
-                <span className="text-[#9990ad]">코드 미리 연습 (클릭해서 구성음 확인)</span>
+                <span className="text-[#9990ad]">코드 미리 연습하기 (클릭해서 구성음 확인)</span>
                 <span className="font-mono-code font-bold text-teal-300">
                   인식됨: {detectedChord ? detectedChord.symbol : '—'}
                 </span>

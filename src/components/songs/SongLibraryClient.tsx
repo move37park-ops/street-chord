@@ -69,7 +69,7 @@ export function SongLibraryClient() {
         <div>
           <h1 className="font-display text-3xl font-bold text-[#ebe7f5]">곡 라이브러리</h1>
           <p className="mt-1.5 text-sm text-[#9990ad]">
-            원하는 곡을 골라 코드 구성을 확인하고 바로 연주해 보세요.
+            연주하고 싶은 곡을 선택해 코드 구성을 확인하고 바로 플레이해 보세요.
           </p>
         </div>
 
@@ -78,7 +78,7 @@ export function SongLibraryClient() {
           className="pixel-btn inline-flex items-center gap-2 bg-pink-500/20 px-4 py-2.5 text-sm font-bold text-pink-200 hover:bg-pink-500/30"
         >
           <Plus className="h-4 w-4" aria-hidden="true" />
-          <span>새 곡 추가</span>
+          <span>새 곡 만들기</span>
         </Link>
       </div>
 
@@ -97,7 +97,7 @@ export function SongLibraryClient() {
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="곡 제목, 아티스트, 키(Key) 검색..."
+            placeholder="곡 제목, 아티스트 또는 Key 검색..."
             className="w-full border-2 border-[#3f3657] bg-[#110e1a] py-2 pl-9 pr-3 text-sm text-[#ebe7f5] placeholder:text-[#6f6685] focus:border-violet-400"
           />
         </div>
@@ -133,7 +133,7 @@ export function SongLibraryClient() {
             >
               {genres.map((g) => (
                 <option key={g} value={g}>
-                  {g === 'ALL' ? '모든 장르' : g}
+                  {g === 'ALL' ? '전체 장르' : g}
                 </option>
               ))}
             </select>

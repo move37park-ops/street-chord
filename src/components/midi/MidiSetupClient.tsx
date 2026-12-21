@@ -105,7 +105,7 @@ export function MidiSetupClient() {
         <div>
           <h1 className="font-display text-3xl font-bold text-[#ebe7f5]">MIDI 연결 및 테스트</h1>
           <p className="mt-1.5 text-sm text-[#9990ad]">
-            USB MIDI 키보드를 연결하거나 PC 가상 키보드로 코드 인식을 확인하세요.
+            USB MIDI 키보드를 연결하고 건반 입력이 정상적으로 인식되는지 확인하세요.
           </p>
         </div>
 
@@ -125,10 +125,10 @@ export function MidiSetupClient() {
         >
           <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-violet-300" aria-hidden="true" />
           <div>
-            <p className="font-bold">현재 브라우저에서 Web MIDI API가 지원되지 않습니다.</p>
+            <p className="font-bold">현재 브라우저에서는 Web MIDI를 지원하지 않습니다.</p>
             <p className="mt-1 text-xs text-violet-200/80">
-              실제 USB MIDI 키보드를 사용하려면 PC용 Chrome 또는 Edge 브라우저를 이용해 주세요.
-              지금은 아래 PC 키보드 가상 입력 모드로 모든 기능을 바로 테스트할 수 있습니다.
+              MIDI 키보드 연결을 위해 PC용 Chrome 또는 Edge 브라우저를 이용해 주세요. 현재는 아래
+              PC 가상 키보드로 임시 테스트할 수 있습니다.
             </p>
           </div>
         </div>
@@ -179,6 +179,9 @@ export function MidiSetupClient() {
                 {midiStatus}
               </span>
             </div>
+            <p className="mt-1.5 text-xs text-[#9990ad]">
+              USB 케이블로 MIDI 키보드를 연결한 뒤 아래 버튼을 눌러주세요.
+            </p>
 
             <div className="mt-3 flex gap-2">
               <button
@@ -187,7 +190,7 @@ export function MidiSetupClient() {
                 onClick={() => void connectMidi()}
                 className="pixel-btn flex-1 bg-teal-300 px-4 py-2.5 text-xs font-bold text-[#0d0b14] hover:bg-teal-200 disabled:cursor-not-allowed disabled:opacity-40"
               >
-                MIDI 연결
+                MIDI 장치 연결하기
               </button>
               <button
                 type="button"
@@ -207,7 +210,7 @@ export function MidiSetupClient() {
                 htmlFor="midi-device-select"
                 className="block text-xs font-bold text-[#9990ad]"
               >
-                감지된 MIDI 입력 장치 ({devices.length})
+                감지된 MIDI 입력 장치 ({devices.length}개)
               </label>
               <select
                 id="midi-device-select"
@@ -217,7 +220,7 @@ export function MidiSetupClient() {
                 className="mt-1.5 w-full border-2 border-[#3f3657] bg-[#110e1a] px-3 py-2.5 text-xs text-[#ebe7f5] disabled:opacity-50"
               >
                 {devices.length === 0 ? (
-                  <option value="">연결된 MIDI 장치가 없습니다</option>
+                  <option value="">연결된 MIDI 장치가 없습니다.</option>
                 ) : (
                   devices.map((device) => (
                     <option key={device.id} value={device.id}>
@@ -230,13 +233,14 @@ export function MidiSetupClient() {
           </div>
 
           <div className="pixel-panel space-y-4 p-5">
-            <h2 className="font-display text-sm font-bold text-[#ebe7f5]">오디오 및 싱크 보정</h2>
+            <h2 className="font-display text-sm font-bold text-[#ebe7f5]">오디오 및 싱크 설정</h2>
 
             <div className="flex items-center justify-between gap-3 border-2 border-[#312945] bg-[#110e1a] p-3">
               <div>
-                <p className="text-xs font-bold text-[#ebe7f5]">내장 피아노 사운드 프리뷰</p>
+                <p className="text-xs font-bold text-[#ebe7f5]">내장 피아노 사운드</p>
                 <p className="text-[11px] text-[#9990ad]">
-                  자체 음원이 있는 디지털 피아노 사용 시 OFF를 권장합니다.
+                  입력한 음을 내장 피아노 소리로 재생합니다. 자체 음원이 있는 디지털 피아노 사용 시
+                  OFF를 권장합니다.
                 </p>
               </div>
               <button
@@ -268,7 +272,8 @@ export function MidiSetupClient() {
                 </span>
               </div>
               <p className="mt-1 text-[11px] text-[#9990ad]">
-                블루투스 스피커·오디오 지연이 느껴질 때 보정합니다. (양수: 판정을 늦춤 / 음수: 당김)
+                블루투스 스피커나 오디오 지연에 맞춰 판정 타이밍을 보정합니다. 양수는 판정을 늦추고,
+                음수는 앞당깁니다.
               </p>
               <input
                 id="global-offset-range"
@@ -293,7 +298,7 @@ export function MidiSetupClient() {
                   onClick={() => setGlobalOffsetMs(0)}
                   className="border-2 border-[#3f3657] bg-[#110e1a] px-2.5 py-1 font-bold text-[#c5bdd6] hover:text-white"
                 >
-                  0ms 초기화
+                  0ms로 초기화
                 </button>
                 <button
                   type="button"
@@ -347,8 +352,8 @@ export function MidiSetupClient() {
                   {detectedChord
                     ? detectedChord.isInversion
                       ? '전위(Inversion) 인식됨'
-                      : '기본 위치(Root)'
-                    : '3개 이상의 구성음을 동시에 누르세요'}
+                      : '기본 위치(Root Position)'
+                    : '코드 구성음 3개 이상을 동시에 눌러주세요.'}
                 </p>
               </div>
 
@@ -357,7 +362,7 @@ export function MidiSetupClient() {
                 <p className="font-mono-code mt-2 text-sm font-bold text-[#ebe7f5]">
                   {activeNotes.length > 0
                     ? activeNotes.map((n) => `${midiNoteToName(n)}(${n})`).join(', ')
-                    : '입력 대기 중'}
+                    : '입력 대기 중...'}
                 </p>
               </div>
 
@@ -399,10 +404,10 @@ export function MidiSetupClient() {
             <div className="flex items-center justify-between">
               <div>
                 <h2 className="font-display text-sm font-bold text-[#ebe7f5]">
-                  코드 인식 체크 (C → G → Am → F)
+                  코드 인식 테스트 (C → G → Am → F)
                 </h2>
                 <p className="mt-0.5 text-xs text-[#9990ad]">
-                  순서대로 코드를 입력해 정상 인식되는지 확인합니다.
+                  화면에 표시되는 코드를 순서대로 연주해 정상 인식되는지 확인합니다.
                 </p>
               </div>
 
@@ -415,7 +420,7 @@ export function MidiSetupClient() {
                 className="inline-flex items-center gap-1 border-2 border-[#3f3657] bg-[#110e1a] px-3 py-1.5 text-xs font-bold text-[#c5bdd6] hover:border-violet-400 hover:text-white"
               >
                 <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>다시 체크</span>
+                <span>다시 테스트하기</span>
               </button>
             </div>
 
@@ -446,9 +451,9 @@ export function MidiSetupClient() {
                         완료
                       </p>
                     ) : active ? (
-                      <p className="mt-1.5 text-[11px] font-bold text-violet-300">입력하세요</p>
+                      <p className="mt-1.5 text-[11px] font-bold text-violet-300">지금 입력하세요</p>
                     ) : (
-                      <p className="mt-1.5 text-[11px] text-[#6f6685]">대기</p>
+                      <p className="mt-1.5 text-[11px] text-[#6f6685]">다음 코드 대기 중</p>
                     )}
                   </div>
                 );
@@ -458,13 +463,13 @@ export function MidiSetupClient() {
             {practiceCompleted ? (
               <div className="mt-4 flex items-center justify-between border-2 border-teal-300 bg-teal-400/15 px-4 py-3 text-xs text-teal-200">
                 <span className="font-bold">
-                  모든 테스트 코드가 정상 인식되었습니다. 이제 곡을 선택해 플레이해 보세요.
+                  모든 코드 인식 테스트를 통과했습니다. 이제 곡을 선택해 연주를 시작해 보세요.
                 </span>
                 <Link
                   href="/songs"
                   className="pixel-btn bg-teal-300 px-3 py-1.5 font-bold text-[#0d0b14] hover:bg-teal-200"
                 >
-                  곡 라이브러리 →
+                  곡 라이브러리 보기 →
                 </Link>
               </div>
             ) : null}

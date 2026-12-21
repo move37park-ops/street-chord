@@ -631,21 +631,21 @@ function GamePlayStage({ song }: { song: Song }) {
         <div className="mb-1 flex items-center justify-between px-0.5 text-[11px]">
           <div className="flex items-center gap-1.5">
             <span className="border-2 border-[#3f3657] bg-[#100d1a]/95 px-2 py-0.5 text-[#c5bdd6]">
-              입력 중 코드:{' '}
+              입력 중인 코드:{' '}
               <strong className="font-mono-code text-emerald-300">
                 {detectedChord ? detectedChord.symbol : '—'}
               </strong>
             </span>
             {nextTarget?.parsed ? (
               <span className="hidden border-2 border-cyan-400/60 bg-[#111926]/95 px-2 py-0.5 font-semibold text-cyan-200 sm:inline">
-                목표 구성음: {nextTarget.parsed.noteNames.join(' · ')}
+                목표 코드 구성음: {nextTarget.parsed.noteNames.join(' · ')}
               </span>
             ) : null}
           </div>
           <span className="border-2 border-[#352c4b] bg-[#100d1a]/95 px-2 py-0.5 text-[#9990ad]">
             {inputMode === 'keyboard'
               ? 'PC 키보드(A~;) · ESC 일시정지'
-              : 'MIDI 연주 · ESC 일시정지'}
+              : 'MIDI 연주 중 · ESC 일시정지'}
           </span>
         </div>
 
@@ -704,8 +704,8 @@ function GamePlayStage({ song }: { song: Song }) {
                   <Piano className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>
                     {midiStatus === 'connected' && selectedDevice
-                      ? `MIDI 연결됨 (${selectedDevice.name})`
-                      : 'MIDI 연결'}
+                      ? `MIDI 연결됨: ${selectedDevice.name}`
+                      : 'MIDI 키보드 연결하기'}
                   </span>
                 </button>
 
@@ -733,7 +733,7 @@ function GamePlayStage({ song }: { song: Song }) {
                 {phase === 'LOADING' ? (
                   <>
                     <Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" />
-                    <span>YouTube MV 로딩 중...</span>
+                    <span>YouTube MV 불러오는 중...</span>
                   </>
                 ) : (
                   <>
@@ -744,8 +744,8 @@ function GamePlayStage({ song }: { song: Song }) {
               </button>
 
               <p className="mt-3 text-[11px] text-[#9990ad]">
-                하단 건반의 파란 표시가 다음 코드 구성음입니다. 옥타브와 전위는 자유롭게 연주할 수
-                있습니다.
+                하단 건반의 파란 표시가 다음 목표 코드 구성음입니다. 옥타브와 전위는 자유롭게 연주할
+                수 있습니다.
               </p>
             </div>
           </div>

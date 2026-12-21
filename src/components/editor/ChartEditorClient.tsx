@@ -356,8 +356,8 @@ function ChartEditorWorkspace({
             코드 타임라인 에디터
           </h1>
           <p className="mt-1 text-xs text-[#9990ad] sm:text-sm">
-            YouTube MV를 재생하며 MIDI나 팔레트로 코드를 찍고, 바로 테스트하거나 JSON으로 내보낼
-            수 있습니다.
+            YouTube MV를 재생하며 MIDI 키보드로 코드를 기록하세요. 빠른 팔레트나 자동 기록 기능으로
+            나만의 코드 타임라인을 만들 수 있습니다.
           </p>
         </div>
 
@@ -596,7 +596,7 @@ function ChartEditorWorkspace({
                   }`}
                 >
                   <Radio className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>실시간 건반 자동 기록 {liveRecordEnabled ? 'REC' : 'OFF'}</span>
+                  <span>{liveRecordEnabled ? '자동 기록 중 (REC)' : '자동 기록 OFF'}</span>
                 </button>
               </div>
             </div>
@@ -604,7 +604,7 @@ function ChartEditorWorkspace({
             <div className="flex flex-wrap items-end gap-2">
               <div className="w-32">
                 <label htmlFor="manual-chord-symbol" className="block text-[11px] text-[#9990ad]">
-                  코드 심볼
+                  코드 심볼 입력
                 </label>
                 <input
                   id="manual-chord-symbol"
@@ -617,7 +617,7 @@ function ChartEditorWorkspace({
 
               <div className="w-32">
                 <label htmlFor="manual-section" className="block text-[11px] text-[#9990ad]">
-                  구간 라벨
+                  구간 이름 (선택)
                 </label>
                 <input
                   id="manual-section"
@@ -635,19 +635,19 @@ function ChartEditorWorkspace({
                 className="pixel-btn inline-flex items-center gap-1 bg-pink-400 px-3.5 py-1.5 text-xs font-bold text-[#0d0b14] hover:bg-pink-300 disabled:opacity-40"
               >
                 <Plus className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>현재 시점({formatTimestampMs(currentTime)}) 추가</span>
+                <span>현재 시점({formatTimestampMs(currentTime)})에 추가</span>
               </button>
 
               <span className="font-mono-code text-[11px] text-[#9990ad]">
                 {manualChordParsed
-                  ? `구성음: ${manualChordParsed.noteNames.join(' · ')}`
+                  ? `코드 구성음: ${manualChordParsed.noteNames.join(' · ')}`
                   : '잘못된 코드 형식'}
               </span>
             </div>
 
             <div>
               <p className="mb-1.5 text-[11px] text-[#9990ad]">
-                빠른 코드 팔레트 (클릭 시 현재 재생 시점에 즉시 삽입)
+                빠른 코드 팔레트 (클릭하면 현재 재생 시점에 바로 추가됩니다)
               </p>
               <div className="flex flex-wrap gap-1.5">
                 {COMMON_EDITOR_CHORDS.map((ch) => (
@@ -673,8 +673,8 @@ function ChartEditorWorkspace({
                 </span>
                 <span className="text-[#6f6685]">
                   {liveRecordEnabled
-                    ? '건반으로 코드를 누르면 현재 시점에 자동 추가됩니다.'
-                    : '자동 기록을 켜고 연주하면 타임라인이 자동으로 생성됩니다.'}
+                    ? '코드를 연주하면 현재 시점에 자동으로 추가됩니다.'
+                    : '자동 기록을 켜고 연주하면 코드 타임라인이 자동으로 생성됩니다.'}
                 </span>
               </div>
               <VirtualPianoBar

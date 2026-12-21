@@ -20,7 +20,7 @@ export function TopNav() {
 
   const badgeText =
     inputMode === 'midi' && midiStatus === 'connected' && selectedDevice
-      ? `MIDI: ${selectedDevice.name}`
+      ? `MIDI 연결됨: ${selectedDevice.name}`
       : inputMode === 'keyboard'
         ? 'PC 가상 키보드'
         : 'MIDI 미연결';
