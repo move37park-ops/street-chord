@@ -215,6 +215,7 @@ function createUltraModernSkyTexture(): THREE.CanvasTexture {
 
 /**
  * Recessed lower-megacity abyss deck texture (64x64) seen far below the elevated maglev expressway.
+ * Kept deep and understated so it conveys elevation depth without adding visual clutter.
  */
 function createLowerCityAbyssTexture(): THREE.CanvasTexture {
   const size = 64;
@@ -224,23 +225,23 @@ function createLowerCityAbyssTexture(): THREE.CanvasTexture {
   const ctx = canvas.getContext('2d')!;
   const rng = createRng(55317);
 
-  ctx.fillStyle = '#0b0915';
+  ctx.fillStyle = '#090813';
   ctx.fillRect(0, 0, size, size);
 
   // Subtle submerged city avenue grid
-  ctx.fillStyle = '#131024';
-  ctx.fillRect(0, 0, size, 2);
+  ctx.fillStyle = '#110e20';
+  ctx.fillRect(0, 0, size, 1);
   ctx.fillRect(0, 32, size, 1);
-  ctx.fillRect(0, 0, 2, size);
+  ctx.fillRect(0, 0, 1, size);
   ctx.fillRect(32, 0, 1, size);
 
-  // Faint lower-tier city blocks & tiny distant streetlights
-  const microLights = ['#22d3ee', '#a78bfa', '#f472b6', '#fde68a'];
-  for (let i = 0; i < 34; i++) {
+  // Ultra-sparse faint distant streetlights far below
+  const microLights = ['#228fa6', '#6d5bd0', '#9d4c7c'];
+  for (let i = 0; i < 12; i++) {
     const x = Math.floor(rng() * size);
     const y = Math.floor(rng() * size);
-    ctx.fillStyle = rng() > 0.25 ? '#161329' : microLights[Math.floor(rng() * microLights.length)];
-    ctx.fillRect(x, y, rng() > 0.7 ? 2 : 1, 1);
+    ctx.fillStyle = rng() > 0.35 ? '#151226' : microLights[Math.floor(rng() * microLights.length)];
+    ctx.fillRect(x, y, 1, 1);
   }
 
   return makePixelTexture(canvas, 10, 10);
@@ -317,18 +318,17 @@ function createCrackedMaglevRoadTexture(): THREE.CanvasTexture {
 }
 
 /**
- * Refined 32x64 pixel-art ultra-modern glass curtain-wall facade:
- * - Architectural mullion bays, twilight edge rim-light, floor spandrels
- * - Cohesive lit office/habitat clusters (warm ivory + restrained primary/secondary neon)
- * - Shattered dark glass bays for apocalyptic ruin character
+ * Refined 32x64 pixel-art minimalist glass curtain-wall facade:
+ * - Monumental matte slate-indigo architecture with clean mullions & subtle twilight edge rim-light
+ * - Strict visual restraint: mostly quiet dark glass & shattered voids with sparse, cohesive lit
+ *   window clusters in ONE muted accent tone per building so the flanking skyline stays calm & high-craft.
  */
 function createGlassMonolithTexture(
   seed: number,
   frameHex: string,
   glassHex: string,
   rimHex: string,
-  primaryNeonHex: string,
-  secondaryNeonHex: string,
+  accentHex: string,
 ): THREE.CanvasTexture {
   const w = 32;
   const h = 64;
@@ -341,10 +341,9 @@ function createGlassMonolithTexture(
   ctx.fillStyle = frameHex;
   ctx.fillRect(0, 0, w, h);
 
-  // Crisp twilight rim-light along architectural outer edges
+  // Subtle twilight edge catchlight defining clean monolith silhouettes
   ctx.fillStyle = rimHex;
   ctx.fillRect(0, 0, 1, h);
-  ctx.fillRect(w - 1, 0, 1, h);
   ctx.fillRect(0, 0, w, 1);
 
   // Sleek vertical glass curtain bays (4px bay + 1px dark mullion)
@@ -353,56 +352,42 @@ function createGlassMonolithTexture(
     ctx.fillRect(x, 2, 4, h - 4);
   }
 
-  // Horizontal structural floor spandrels every 6px + subtle recessed dark band
-  for (let y = 0; y < h; y += 6) {
-    ctx.fillStyle = '#0d0b17';
+  // Horizontal structural floor spandrels every 7px
+  for (let y = 0; y < h; y += 7) {
+    ctx.fillStyle = '#0c0b16';
     ctx.fillRect(1, y, w - 2, 2);
   }
 
-  // Cohesive lit floor bands & shattered apocalyptic glass voids
-  for (let y = 2; y < h - 2; y += 6) {
-    const floorMood = rng();
-    const isDarkDamageFloor = floorMood < 0.24;
-    const isAccentFloor = floorMood > 0.86;
+  // Sparse, intentional window clusters + shattered dark apocalyptic voids
+  for (let y = 2; y < h - 3; y += 7) {
+    const floorRoll = rng();
+    const isDarkFloor = floorRoll < 0.34;
+    const isQuietAccentFloor = floorRoll > 0.89;
 
     for (let x = 3; x < w - 3; x += 5) {
       const roll = rng();
-      if (isDarkDamageFloor || roll < 0.34) {
-        // Shattered / unpowered black glass bay
-        ctx.fillStyle = '#08070f';
-        ctx.fillRect(x, y, 4, 4);
-      } else if (isAccentFloor && roll > 0.45) {
-        // Sleek horizontal neon office/penthouse strip
-        ctx.fillStyle = primaryNeonHex;
-        ctx.fillRect(x, y + 1, 4, 2);
-      } else if (roll < 0.44) {
-        // Warm soft twilight interior glow (keeps neon accents tasteful, not noisy)
-        ctx.fillStyle = roll < 0.39 ? '#c7d2fe' : '#fde68a';
-        ctx.fillRect(x + 1, y + 2, 2, 1);
-      } else if (roll < 0.5) {
-        ctx.fillStyle = secondaryNeonHex;
+      if (isDarkFloor || roll < 0.42) {
+        // Shattered / unpowered dark glass bay
+        ctx.fillStyle = '#080710';
+        ctx.fillRect(x, y, 4, 5);
+      } else if (isQuietAccentFloor && roll > 0.55) {
+        // Restrained single-hue horizontal architectural strip
+        ctx.fillStyle = accentHex;
         ctx.fillRect(x, y + 2, 3, 1);
+      } else if (roll < 0.49) {
+        // Quiet muted interior light speck (low contrast so it never fights the road/HUD)
+        ctx.fillStyle = roll < 0.45 ? '#8e96b8' : accentHex;
+        ctx.fillRect(x + 1, y + 2, 2, 1);
       }
     }
   }
-
-  // Architectural vertical neon corner blade (clean segments with occasional damaged gaps)
-  ctx.fillStyle = primaryNeonHex;
-  for (let y = 4; y < h - 4; y += 2) {
-    if (rng() > 0.26) {
-      ctx.fillRect(1, y, 1, 2);
-    }
-  }
-
-  // Top penthouse neon cornice bar
-  ctx.fillStyle = primaryNeonHex;
-  ctx.fillRect(3, 2, w - 6, 1);
 
   return makePixelTexture(canvas);
 }
 
 /**
- * Distant colossal arcology silhouette texture (16x48) with subtle vertical ribs & high beacons.
+ * Distant colossal arcology silhouette texture (16x48):
+ * Clean monumental vertical ribs fading smoothly into twilight mist with minimal window noise.
  */
 function createArcologyTexture(seed: number, accentHex: string): THREE.CanvasTexture {
   const w = 16;
@@ -413,70 +398,27 @@ function createArcologyTexture(seed: number, accentHex: string): THREE.CanvasTex
   const ctx = canvas.getContext('2d')!;
   const rng = createRng(seed);
 
-  ctx.fillStyle = '#120f22';
+  ctx.fillStyle = '#131024';
   ctx.fillRect(0, 0, w, h);
 
   // Subtle vertical structural ribs
-  ctx.fillStyle = '#191430';
+  ctx.fillStyle = '#18142e';
   for (let x = 2; x < w - 1; x += 4) {
     ctx.fillRect(x, 1, 2, h - 2);
   }
 
-  // Faint twilight edge catchlight
-  ctx.fillStyle = '#29214a';
+  // Faint twilight rim catchlight
+  ctx.fillStyle = '#241d40';
   ctx.fillRect(0, 0, 1, h);
   ctx.fillRect(0, 0, w, 1);
 
-  // Sparse high-altitude observation deck lights
-  for (let y = 4; y < h - 10; y += 8) {
-    if (rng() > 0.55) {
+  // Rare high-altitude slit light (1-2 max per arcology)
+  for (let y = 6; y < h - 18; y += 14) {
+    if (rng() > 0.65) {
       ctx.fillStyle = accentHex;
-      ctx.fillRect(3 + Math.floor(rng() * 8), y, 3, 1);
+      ctx.fillRect(4 + Math.floor(rng() * 6), y, 2, 1);
     }
   }
-
-  return makePixelTexture(canvas);
-}
-
-/**
- * Pixel-art broken floating multi-neon hologram billboard texture (32x16).
- */
-function createHoloBillboardTexture(
-  seed: number,
-  primaryHex: string,
-  accentHex: string,
-): THREE.CanvasTexture {
-  const w = 32;
-  const h = 16;
-  const canvas = document.createElement('canvas');
-  canvas.width = w;
-  canvas.height = h;
-  const ctx = canvas.getContext('2d')!;
-  const rng = createRng(seed);
-
-  ctx.fillStyle = 'rgba(14, 11, 26, 0.86)';
-  ctx.fillRect(0, 0, w, h);
-
-  // Broken neon frame
-  ctx.fillStyle = primaryHex;
-  ctx.fillRect(0, 0, w, 1);
-  ctx.fillRect(0, h - 1, w - 6, 1);
-  ctx.fillRect(0, 0, 1, h);
-  ctx.fillRect(w - 1, 0, 1, h - 5);
-
-  // Pixel glyph bars
-  for (let row = 3; row < h - 3; row += 3) {
-    const segLen = 5 + Math.floor(rng() * 13);
-    ctx.fillStyle = row === 3 ? '#f5f3ff' : primaryHex;
-    ctx.fillRect(3, row, segLen, 2);
-    if (rng() > 0.4) {
-      ctx.fillStyle = accentHex;
-      ctx.fillRect(21, row, 6, 2);
-    }
-  }
-
-  // Broken glitch corner
-  ctx.clearRect(w - 7, h - 6, 7, 6);
 
   return makePixelTexture(canvas);
 }
@@ -579,12 +521,13 @@ function createPixelChordSignTexture(chordSymbol: string): THREE.CanvasTexture {
 }
 
 /**
- * Builds one seamless architectural district chunk of an ultra-modern ruined megacity:
- * - 5 distinct futuristic silhouettes (Stepped Arcology, Twin Skywalk Towers, Fractured Ruin,
- *   Cantilevered Overhang Deck, Low Tech Podium) creating rhythmic skyline variety
- * - Elevated expressway support piers dropping into the lower-city abyss
- * - Detailed high overhead skybridges / severed viaduct spans with support pylons & dangling cables
- * - Panoramic far arcology silhouettes (x = ±36..58) for layered parallax depth
+ * Builds one seamless, composed architectural district chunk of an ultra-modern ruined megacity:
+ * - Clean negative space & generous setback (inner walls >= ±19.5) so the road, MV, and chord gates
+ *   remain the undisputed visual focal point
+ * - 5 distinct monumental silhouettes (Stepped Arcology, Twin Skywalk Spires, Fractured Ruin,
+ *   Cantilevered Overhang Deck, Low Minimalist Tech Podium) with restrained single-accent trim
+ * - Zero cluttered floating billboards and zero heavy overhead bridges clashing with the top MV
+ * - Elevated expressway support piers + panoramic far arcology silhouettes (x = ±40..64)
  */
 function createSpaciousUltraModernCityChunk(
   chunkLength: number,
@@ -594,17 +537,13 @@ function createSpaciousUltraModernCityChunk(
   roofMat: THREE.MeshBasicMaterial,
   trimRimMat: THREE.MeshBasicMaterial,
   spireMat: THREE.MeshBasicMaterial,
-  beaconMats: readonly THREE.MeshBasicMaterial[],
+  accentStripMats: readonly THREE.MeshBasicMaterial[],
   bridgeMat: THREE.MeshBasicMaterial,
-  bridgeGlowMats: readonly THREE.MeshBasicMaterial[],
-  holoMats: readonly THREE.MeshBasicMaterial[],
   arcologyMats: readonly THREE.MeshBasicMaterial[],
   pierMat: THREE.MeshBasicMaterial,
   unitBoxGeo: THREE.BoxGeometry,
-  holoGeo: THREE.PlaneGeometry,
-): { group: THREE.Group; holoMeshes: THREE.Mesh[] } {
+): THREE.Group {
   const group = new THREE.Group();
-  const holoMeshes: THREE.Mesh[] = [];
   const rng = createRng(seed);
 
   const makeBox = (
@@ -629,20 +568,19 @@ function createSpaciousUltraModernCityChunk(
   for (let p = 0; p < pierCount; p++) {
     const pz = -chunkLength / 2 + (p + 0.5) * pierSpacing;
     for (const side of [-1, 1] as const) {
-      makeBox(pierMat, 0.72, 4.4, 0.85, side * (roadWidth / 2 - 0.5), -2.25, pz);
+      makeBox(pierMat, 0.68, 4.4, 0.8, side * (roadWidth / 2 - 0.5), -2.25, pz);
     }
-    // Cross-girder beneath elevated road deck
-    makeBox(pierMat, roadWidth - 0.4, 0.42, 0.65, 0, -0.32, pz);
+    makeBox(pierMat, roadWidth - 0.4, 0.38, 0.6, 0, -0.32, pz);
   }
 
   for (const side of [-1, 1] as const) {
-    // Mid-distance ultra-modern ruined towers with generous setback (inner wall >= ±16.5)
-    let zCursor = -chunkLength / 2 + 5;
+    // Composed midground ruined towers with generous setback (inner wall >= ±19.5) and breathing room
+    let zCursor = -chunkLength / 2 + 6;
     let slotIdx = 0;
-    while (zCursor < chunkLength / 2 - 9) {
+    while (zCursor < chunkLength / 2 - 10) {
       const archetype = (slotIdx + seed + (side === 1 ? 2 : 0)) % 5;
       const facadeMat = facadeMats[Math.floor(rng() * facadeMats.length)];
-      const accentMat = beaconMats[Math.floor(rng() * beaconMats.length)];
+      const accentMat = accentStripMats[Math.floor(rng() * accentStripMats.length)];
       const wallMats: THREE.Material[] = [
         facadeMat,
         facadeMat,
@@ -652,68 +590,63 @@ function createSpaciousUltraModernCityChunk(
         facadeMat,
       ];
 
-      const bw = 5.4 + rng() * 3.4;
-      const bd = 5.8 + rng() * 3.8;
-      // Generous setback so skyline frames the highway cleanly without crowding the road
-      const xPos = side * (17.2 + bw / 2 + rng() * 4.5);
+      const bw = 5.6 + rng() * 3.0;
+      const bd = 6.2 + rng() * 3.4;
+      const xPos = side * (19.5 + bw / 2 + rng() * 4.8);
       const zPos = zCursor + bd / 2;
       const baseFloorY = -4.2;
 
       if (archetype === 0) {
-        // Archetype A: Stepped Neo-Brutalist Arcology + Rooftop Spire & Rim Collar
-        const podiumH = 6.2 + rng() * 2.5;
-        const towerH = 12.0 + rng() * 11.0;
+        // Archetype A: Monumental Stepped Neo-Brutalist Arcology (single slim vertical light line)
+        const podiumH = 6.0 + rng() * 2.4;
+        const towerH = 12.5 + rng() * 10.5;
         makeBox(wallMats, bw, podiumH, bd, xPos, baseFloorY + podiumH / 2, zPos);
-        makeBox(trimRimMat, bw + 0.25, 0.28, bd + 0.25, xPos, baseFloorY + podiumH, zPos);
+        makeBox(trimRimMat, bw + 0.2, 0.24, bd + 0.2, xPos, baseFloorY + podiumH, zPos);
 
         const uW = bw * 0.72;
         const uD = bd * 0.74;
         const tY = baseFloorY + podiumH;
         makeBox(wallMats, uW, towerH, uD, xPos + side * 0.45, tY + towerH / 2, zPos);
 
-        // Glowing architectural vertical neon blade along highway-facing corner
+        // Single restrained vertical architectural accent edge
         makeBox(
           accentMat,
-          0.18,
-          towerH * 0.82,
-          0.18,
-          xPos + side * 0.45 - side * (uW / 2 + 0.08),
+          0.14,
+          towerH * 0.76,
+          0.14,
+          xPos + side * 0.45 - side * (uW / 2 + 0.06),
           tY + towerH * 0.5,
-          zPos + uD / 2 + 0.06,
+          zPos + uD / 2 + 0.05,
         );
 
         const topY = tY + towerH;
-        const cH = 2.6 + rng() * 3.0;
-        makeBox(roofMat, uW * 0.56, cH, uD * 0.58, xPos + side * 0.45, topY + cH / 2, zPos);
-        const sH = 4.0 + rng() * 4.5;
-        makeBox(spireMat, 0.16, sH, 0.16, xPos + side * 0.45, topY + cH + sH / 2, zPos);
-        makeBox(accentMat, 0.38, 0.38, 0.38, xPos + side * 0.45, topY + cH + sH + 0.2, zPos);
+        const cH = 2.6 + rng() * 2.8;
+        makeBox(roofMat, uW * 0.54, cH, uD * 0.56, xPos + side * 0.45, topY + cH / 2, zPos);
+        const sH = 4.2 + rng() * 4.2;
+        makeBox(spireMat, 0.14, sH, 0.14, xPos + side * 0.45, topY + cH + sH / 2, zPos);
+        makeBox(accentMat, 0.3, 0.3, 0.3, xPos + side * 0.45, topY + cH + sH + 0.16, zPos);
       } else if (archetype === 1) {
-        // Archetype B: Twin Slender Glass Spires linked by an illuminated mid-air sky-corridor
-        const h1 = 15.0 + rng() * 9.0;
-        const h2 = 12.5 + rng() * 7.0;
+        // Archetype B: Twin Slender Glass Spires linked by a quiet sky-corridor
+        const h1 = 15.5 + rng() * 8.0;
+        const h2 = 12.5 + rng() * 6.5;
         const sW = bw * 0.44;
         const sD = bd * 0.42;
         const gap = sD * 0.85;
         makeBox(wallMats, sW, h1, sD, xPos, baseFloorY + h1 / 2, zPos - gap);
-        makeBox(wallMats, sW, h2, sD, xPos + side * 0.5, baseFloorY + h2 / 2, zPos + gap);
+        makeBox(wallMats, sW, h2, sD, xPos + side * 0.45, baseFloorY + h2 / 2, zPos + gap);
 
-        // Linking sky-corridor between twin spires
         const linkY = baseFloorY + Math.min(h1, h2) * 0.64;
-        makeBox(bridgeMat, sW * 0.72, 1.3, gap * 2, xPos + side * 0.25, linkY, zPos);
-        makeBox(accentMat, sW * 0.76, 0.16, gap * 2, xPos + side * 0.25, linkY - 0.68, zPos);
+        makeBox(bridgeMat, sW * 0.72, 1.15, gap * 2, xPos + side * 0.22, linkY, zPos);
+        makeBox(accentMat, sW * 0.74, 0.14, gap * 2, xPos + side * 0.22, linkY - 0.6, zPos);
 
-        // Twin antennas
-        makeBox(spireMat, 0.14, 4.2, 0.14, xPos, baseFloorY + h1 + 2.1, zPos - gap);
-        makeBox(accentMat, 0.34, 0.34, 0.34, xPos, baseFloorY + h1 + 4.35, zPos - gap);
+        makeBox(spireMat, 0.12, 3.8, 0.12, xPos, baseFloorY + h1 + 1.9, zPos - gap);
       } else if (archetype === 2) {
-        // Archetype C: Fractured Apocalyptic Ruin Monolith (collapsed upper edge + exposed steel ribs)
-        const mainH = 11.5 + rng() * 9.0;
+        // Archetype C: Fractured Apocalyptic Ruin Monolith (clean asymmetric broken silhouette)
+        const mainH = 11.5 + rng() * 8.5;
         makeBox(wallMats, bw * 0.88, mainH, bd * 0.88, xPos, baseFloorY + mainH / 2, zPos);
         const topY = baseFloorY + mainH;
 
-        // Asymmetric surviving wall slab on outer back half
-        const shardH = 3.2 + rng() * 3.8;
+        const shardH = 3.4 + rng() * 3.8;
         makeBox(
           wallMats,
           bw * 0.44,
@@ -723,127 +656,78 @@ function createSpaciousUltraModernCityChunk(
           topY + shardH / 2,
           zPos - bd * 0.18,
         );
-        // Exposed broken structural steel columns jutting out of ruined top
+        // Exposed broken structural steel columns jutting cleanly out of ruined roof
         for (let r = 0; r < 3; r++) {
-          const rH = 1.4 + rng() * 2.4;
+          const rH = 1.4 + rng() * 2.2;
           makeBox(
             spireMat,
-            0.22,
+            0.18,
             rH,
-            0.22,
-            xPos - side * (bw * 0.24) + (r - 1) * 0.9,
+            0.18,
+            xPos - side * (bw * 0.24) + (r - 1) * 0.85,
             topY + rH / 2,
             zPos + bd * 0.16,
           );
         }
-        // Flickering broken holo-billboard hovering beside the ruined flank
-        const hMat = holoMats[Math.floor(rng() * holoMats.length)];
-        const holo = new THREE.Mesh(holoGeo, hMat);
-        holo.position.set(xPos - side * (bw * 0.48 + 1.5), 6.2 + rng() * 4.5, zPos);
-        holo.rotation.y = side * -0.38;
-        group.add(holo);
-        holoMeshes.push(holo);
       } else if (archetype === 3) {
-        // Archetype D: Cantilevered Observation Overhang Tower with under-lit neon rim
-        const shaftH = 12.0 + rng() * 7.0;
-        const shaftW = bw * 0.58;
-        const shaftD = bd * 0.62;
+        // Archetype D: Cantilevered Observation Overhang Tower with sleek under-lit rim
+        const shaftH = 12.2 + rng() * 6.5;
+        const shaftW = bw * 0.56;
+        const shaftD = bd * 0.6;
         makeBox(wallMats, shaftW, shaftH, shaftD, xPos + side * 0.6, baseFloorY + shaftH / 2, zPos);
 
-        // Overhanging upper crown jutting gracefully toward the highway
-        const deckH = 4.2 + rng() * 2.6;
-        const deckW = bw * 0.96;
-        const deckD = bd * 0.88;
+        const deckH = 4.0 + rng() * 2.4;
+        const deckW = bw * 0.94;
+        const deckD = bd * 0.86;
         const deckY = baseFloorY + shaftH + deckH / 2;
         makeBox(wallMats, deckW, deckH, deckD, xPos - side * 0.35, deckY, zPos);
         makeBox(
           accentMat,
-          deckW + 0.12,
-          0.22,
-          deckD + 0.12,
+          deckW + 0.1,
+          0.18,
+          deckD + 0.1,
           xPos - side * 0.35,
-          baseFloorY + shaftH + 0.12,
+          baseFloorY + shaftH + 0.1,
           zPos,
         );
-        makeBox(trimRimMat, deckW + 0.15, 0.24, deckD + 0.15, xPos - side * 0.35, baseFloorY + shaftH + deckH, zPos);
+        makeBox(
+          trimRimMat,
+          deckW + 0.12,
+          0.2,
+          deckD + 0.12,
+          xPos - side * 0.35,
+          baseFloorY + shaftH + deckH,
+          zPos,
+        );
       } else {
-        // Archetype E: Low Recessed Tech Block (creates airy skyline rhythm & open dusk sky)
-        const lowH = 6.8 + rng() * 3.8;
-        makeBox(wallMats, bw * 0.95, lowH, bd * 0.9, xPos + side * 0.8, baseFloorY + lowH / 2, zPos);
-        makeBox(trimRimMat, bw * 0.98, 0.24, bd * 0.92, xPos + side * 0.8, baseFloorY + lowH, zPos);
-        // Compact rooftop relay dish / holo totem
-        const hMat = holoMats[Math.floor(rng() * holoMats.length)];
-        const holo = new THREE.Mesh(holoGeo, hMat);
-        holo.scale.set(0.85, 0.85, 1);
-        holo.position.set(xPos - side * (bw * 0.35), baseFloorY + lowH + 2.4, zPos);
-        holo.rotation.y = side * -0.35;
-        group.add(holo);
-        holoMeshes.push(holo);
+        // Archetype E: Low Minimalist Tech Block (creates generous calm sky breathing space)
+        const lowH = 6.2 + rng() * 3.4;
+        makeBox(wallMats, bw * 0.92, lowH, bd * 0.88, xPos + side * 1.0, baseFloorY + lowH / 2, zPos);
+        makeBox(trimRimMat, bw * 0.94, 0.22, bd * 0.9, xPos + side * 1.0, baseFloorY + lowH, zPos);
       }
 
       slotIdx++;
-      // Airy spacing between structures so twilight sky & far arcologies stay clearly visible
-      zCursor += bd + 8.5 + rng() * 6.5;
+      // Generous composed spacing so skyline silhouettes read clearly without crowding
+      zCursor += bd + 11.5 + rng() * 6.5;
     }
 
-    // Colossal far background arcology monoliths (x = ±36..58) for grand panoramic depth
-    for (let i = 0; i < 4; i++) {
-      const bw = 9.5 + rng() * 7.5;
-      const bd = 10 + rng() * 7.5;
-      const bh = 28 + rng() * 28;
+    // Colossal far background arcology monoliths (x = ±40..64) for atmospheric parallax depth
+    for (let i = 0; i < 3; i++) {
+      const bw = 11 + rng() * 8;
+      const bd = 11 + rng() * 8;
+      const bh = 30 + rng() * 28;
       const aMat = arcologyMats[Math.floor(rng() * arcologyMats.length)];
-      const ax = side * (36 + rng() * 19);
-      const az = -chunkLength / 2 + (i + 0.5) * (chunkLength / 4) + (rng() - 0.5) * 4;
+      const ax = side * (40 + rng() * 20);
+      const az = -chunkLength / 2 + (i + 0.5) * (chunkLength / 3) + (rng() - 0.5) * 4;
       makeBox(aMat, bw, bh, bd, ax, bh / 2 - 4.2, az);
 
       const peakH = 8 + rng() * 10;
       makeBox(aMat, bw * 0.44, peakH, bd * 0.44, ax, bh - 4.2 + peakH / 2, az);
-      makeBox(spireMat, 0.24, 6.5, 0.24, ax, bh - 4.2 + peakH + 3.25, az);
+      makeBox(spireMat, 0.22, 6.0, 0.22, ax, bh - 4.2 + peakH + 3.0, az);
     }
   }
 
-  // Architectural Overhead Landmark (1 per chunk, cleanly high at y = 17.6):
-  // Alternates between a detailed severed skybridge (with piers & cables) and a sleek transit arch
-  const bz = 0;
-  const by = 17.6;
-  const variant = seed % 3;
-  const glowMat = bridgeGlowMats[seed % bridgeGlowMats.length];
-
-  // Tall flanking bridge pylons anchoring the overhead span down into the city chasm
-  for (const side of [-1, 1] as const) {
-    makeBox(bridgeMat, 1.8, 22.5, 2.2, side * 16.2, 6.8, bz);
-    makeBox(trimRimMat, 2.0, 0.35, 2.4, side * 16.2, by - 0.9, bz);
-  }
-
-  if (variant !== 1) {
-    // Detailed severed futuristic skybridge arms with structural under-truss & dangling cables
-    const leftSpan = makeBox(bridgeMat, 10.8, 1.1, 2.6, -11.6, by, bz);
-    leftSpan.rotation.z = -0.045;
-    const leftTruss = makeBox(roofMat, 10.2, 0.55, 2.1, -11.6, by - 0.72, bz);
-    leftTruss.rotation.z = -0.045;
-    const leftStrip = makeBox(glowMat, 10.5, 0.16, 2.72, -11.6, by - 0.52, bz);
-    leftStrip.rotation.z = -0.045;
-
-    const rightSpan = makeBox(bridgeMat, 9.6, 1.1, 2.6, 12.2, by + 0.3, bz);
-    rightSpan.rotation.z = 0.04;
-    const rightTruss = makeBox(roofMat, 9.0, 0.55, 2.1, 12.2, by - 0.42, bz);
-    rightTruss.rotation.z = 0.04;
-    const rightStrip = makeBox(glowMat, 9.4, 0.16, 2.72, 12.2, by - 0.22, bz);
-    rightStrip.rotation.z = 0.04;
-
-    // Subtle dangling structural cables beneath the severed ends
-    makeBox(spireMat, 0.1, 3.2, 0.1, -6.5, by - 2.1, bz + 0.6);
-    makeBox(spireMat, 0.1, 2.2, 0.1, -7.2, by - 1.6, bz - 0.5);
-    makeBox(spireMat, 0.1, 2.8, 0.1, 7.6, by - 1.6, bz - 0.4);
-  } else {
-    // Sleek intact elevated maglev transit overpass
-    makeBox(bridgeMat, 33.4, 1.05, 2.6, 0, by, bz);
-    makeBox(roofMat, 32.0, 0.5, 2.0, 0, by - 0.7, bz);
-    makeBox(glowMat, 33.0, 0.18, 2.74, 0, by - 0.5, bz);
-    makeBox(trimRimMat, 33.6, 0.22, 2.7, 0, by + 0.6, bz);
-  }
-
-  return { group, holoMeshes };
+  return group;
 }
 
 export function RoadStageCanvas({ chords, bpm, stateRef }: RoadStageCanvasProps) {
@@ -908,21 +792,20 @@ export function RoadStageCanvas({ chords, bpm, stateRef }: RoadStageCanvasProps)
     scene.add(skyMesh);
     disposables.push(skyTex, skyGeo, skyMat);
 
-    // 2. Multi-Neon Floating Ash / Energy Motes (Cyan, Violet, Pink, Mint)
-    const moteCount = 220;
+    // 2. Subtle Atmospheric Twilight Motes (restrained density so sky stays serene)
+    const moteCount = 120;
     const motePositions = new Float32Array(moteCount * 3);
     const moteColors = new Float32Array(moteCount * 3);
     const moteRng = createRng(9917);
     const paletteCols = [
-      new THREE.Color(0x22d3ee),
+      new THREE.Color(0x7dd3fc),
       new THREE.Color(0xa78bfa),
       new THREE.Color(0xf472b6),
-      new THREE.Color(0x34d399),
     ];
     for (let i = 0; i < moteCount; i++) {
       motePositions[i * 3] = (moteRng() - 0.5) * 120;
-      motePositions[i * 3 + 1] = 2 + moteRng() * 38;
-      motePositions[i * 3 + 2] = -5 - moteRng() * 135;
+      motePositions[i * 3 + 1] = 3 + moteRng() * 36;
+      motePositions[i * 3 + 2] = -8 - moteRng() * 130;
       const c = paletteCols[Math.floor(moteRng() * paletteCols.length)];
       moteColors[i * 3] = c.r;
       moteColors[i * 3 + 1] = c.g;
@@ -932,10 +815,10 @@ export function RoadStageCanvas({ chords, bpm, stateRef }: RoadStageCanvasProps)
     moteGeo.setAttribute('position', new THREE.BufferAttribute(motePositions, 3));
     moteGeo.setAttribute('color', new THREE.BufferAttribute(moteColors, 3));
     const moteMat = new THREE.PointsMaterial({
-      size: 0.44,
+      size: 0.36,
       vertexColors: true,
       transparent: true,
-      opacity: 0.68,
+      opacity: 0.42,
       fog: true,
     });
     const motePoints = new THREE.Points(moteGeo, moteMat);
@@ -985,126 +868,51 @@ export function RoadStageCanvas({ chords, bpm, stateRef }: RoadStageCanvasProps)
     scene.add(leftBarrier, rightBarrier, leftTrim, rightTrim);
     disposables.push(barrierGeo, barrierMat, conduitGeo, leftTrimMat, rightTrimMat);
 
-    // 5. Seamless 3-Chunk Ultra-Modern Ruined Megacity (Zero Popping, 5 Architectural Archetypes)
-    const facadeTexA = createGlassMonolithTexture(
-      111,
-      '#151424',
-      '#1f1d36',
-      '#343159',
-      '#22d3ee',
-      '#a78bfa',
-    );
-    const facadeTexB = createGlassMonolithTexture(
-      222,
-      '#181427',
-      '#251f3d',
-      '#403363',
-      '#a78bfa',
-      '#f472b6',
-    );
-    const facadeTexC = createGlassMonolithTexture(
-      333,
-      '#131624',
-      '#1b2236',
-      '#2c3a57',
-      '#34d399',
-      '#22d3ee',
-    );
-    const facadeTexD = createGlassMonolithTexture(
-      444,
-      '#1a1426',
-      '#271d38',
-      '#45315c',
-      '#f472b6',
-      '#a78bfa',
-    );
+    // 5. Seamless 3-Chunk Composed Pixel Megacity (Monumental Restraint, Zero Visual Clutter)
+    const facadeTexA = createGlassMonolithTexture(111, '#121220', '#1a1a30', '#2d2b4c', '#389cb5');
+    const facadeTexB = createGlassMonolithTexture(222, '#141222', '#1e1a34', '#332b54', '#866ee0');
+    const facadeTexC = createGlassMonolithTexture(333, '#131220', '#1c1930', '#30284d', '#ba588d');
     const facadeMats = [
       new THREE.MeshBasicMaterial({ map: facadeTexA }),
       new THREE.MeshBasicMaterial({ map: facadeTexB }),
       new THREE.MeshBasicMaterial({ map: facadeTexC }),
-      new THREE.MeshBasicMaterial({ map: facadeTexD }),
     ];
-    const roofMat = new THREE.MeshBasicMaterial({ color: 0x100e1d });
-    const trimRimMat = new THREE.MeshBasicMaterial({ color: 0x352e54 });
-    const spireMat = new THREE.MeshBasicMaterial({ color: 0x4b4070 });
-    const pierMat = new THREE.MeshBasicMaterial({ color: 0x171426 });
-    const beaconMats = [
-      new THREE.MeshBasicMaterial({ color: 0x22d3ee }),
-      new THREE.MeshBasicMaterial({ color: 0xa78bfa }),
-      new THREE.MeshBasicMaterial({ color: 0xf472b6 }),
-      new THREE.MeshBasicMaterial({ color: 0x34d399 }),
+    const roofMat = new THREE.MeshBasicMaterial({ color: 0x0f0d1b });
+    const trimRimMat = new THREE.MeshBasicMaterial({ color: 0x2c2647 });
+    const spireMat = new THREE.MeshBasicMaterial({ color: 0x3f3660 });
+    const pierMat = new THREE.MeshBasicMaterial({ color: 0x151224 });
+    // Muted architectural accent strips so flanking towers stay calm behind bright gameplay neon
+    const accentStripMats = [
+      new THREE.MeshBasicMaterial({ color: 0x2ba4be }),
+      new THREE.MeshBasicMaterial({ color: 0x8b6ee6 }),
+      new THREE.MeshBasicMaterial({ color: 0xc45c93 }),
     ];
-    const bridgeMat = new THREE.MeshBasicMaterial({ color: 0x1a162c });
-    const bridgeGlowMats = [
-      new THREE.MeshBasicMaterial({ color: 0x22d3ee }),
-      new THREE.MeshBasicMaterial({ color: 0xa78bfa }),
-      new THREE.MeshBasicMaterial({ color: 0xf472b6 }),
-    ];
+    const bridgeMat = new THREE.MeshBasicMaterial({ color: 0x181429 });
 
-    const arcologyTexA = createArcologyTexture(701, '#a78bfa');
-    const arcologyTexB = createArcologyTexture(709, '#22d3ee');
+    const arcologyTexA = createArcologyTexture(701, '#6f5bc2');
+    const arcologyTexB = createArcologyTexture(709, '#2b8299');
     const arcologyMats = [
       new THREE.MeshBasicMaterial({ map: arcologyTexA }),
       new THREE.MeshBasicMaterial({ map: arcologyTexB }),
     ];
 
-    const holoTexA = createHoloBillboardTexture(44, '#22d3ee', '#a78bfa');
-    const holoTexB = createHoloBillboardTexture(88, '#f472b6', '#a78bfa');
-    const holoTexC = createHoloBillboardTexture(132, '#34d399', '#22d3ee');
-    const holoTexD = createHoloBillboardTexture(176, '#a78bfa', '#f472b6');
-    const holoMats = [
-      new THREE.MeshBasicMaterial({
-        map: holoTexA,
-        transparent: true,
-        opacity: 0.78,
-        side: THREE.DoubleSide,
-      }),
-      new THREE.MeshBasicMaterial({
-        map: holoTexB,
-        transparent: true,
-        opacity: 0.76,
-        side: THREE.DoubleSide,
-      }),
-      new THREE.MeshBasicMaterial({
-        map: holoTexC,
-        transparent: true,
-        opacity: 0.76,
-        side: THREE.DoubleSide,
-      }),
-      new THREE.MeshBasicMaterial({
-        map: holoTexD,
-        transparent: true,
-        opacity: 0.74,
-        side: THREE.DoubleSide,
-      }),
-    ];
-
     const sharedCityBoxGeo = new THREE.BoxGeometry(1, 1, 1);
-    const sharedHoloGeo = new THREE.PlaneGeometry(4.2, 2.1);
 
     disposables.push(
       sharedCityBoxGeo,
-      sharedHoloGeo,
       facadeTexA,
       facadeTexB,
       facadeTexC,
-      facadeTexD,
       ...facadeMats,
       roofMat,
       trimRimMat,
       spireMat,
       pierMat,
-      ...beaconMats,
+      ...accentStripMats,
       bridgeMat,
-      ...bridgeGlowMats,
       arcologyTexA,
       arcologyTexB,
       ...arcologyMats,
-      holoTexA,
-      holoTexB,
-      holoTexC,
-      holoTexD,
-      ...holoMats,
     );
 
     // 3 unique seamless chunks (total loop 264u): each chunk only wraps when its trailing edge
@@ -1120,14 +928,11 @@ export function RoadStageCanvas({ chords, bpm, stateRef }: RoadStageCanvasProps)
         roofMat,
         trimRimMat,
         spireMat,
-        beaconMats,
+        accentStripMats,
         bridgeMat,
-        bridgeGlowMats,
-        holoMats,
         arcologyMats,
         pierMat,
         sharedCityBoxGeo,
-        sharedHoloGeo,
       ),
     );
     const cityTotalLength = cityChunks.length * cityChunkLength; // 264
@@ -1135,13 +940,11 @@ export function RoadStageCanvas({ chords, bpm, stateRef }: RoadStageCanvasProps)
     const cityWrapBackZ = cityWrapFrontZ - cityTotalLength; // -196 (leading edge = -152 < fog far)
 
     for (let i = 0; i < cityChunks.length; i++) {
-      cityChunks[i].group.position.z = cityWrapBackZ + i * cityChunkLength;
-      scene.add(cityChunks[i].group);
+      cityChunks[i].position.z = cityWrapBackZ + i * cityChunkLength;
+      scene.add(cityChunks[i]);
     }
 
-    const allHolos = cityChunks.flatMap((c) => c.holoMeshes);
-
-    // 6. BPM Pulse Telemetry Crossbars & Sleek Dual-Neon Cantilevered Light Pylons
+    // 6. BPM Pulse Telemetry Crossbars & Calm Slim Highway Light Pylons
     const safeBpm = bpm > 40 ? bpm : 100;
     const beatSpacing = (60 / safeBpm) * ROAD_SPEED;
     const beatBarCount = Math.ceil(174 / beatSpacing) + 2;
@@ -1161,19 +964,19 @@ export function RoadStageCanvas({ chords, bpm, stateRef }: RoadStageCanvasProps)
     }
     disposables.push(beatBarGeo, beatBarMat);
 
-    // Sleek Slim Futuristic Light Pylons (10 pairs covering -158..+22 seamlessly beyond fog & camera)
-    const pylonSpacing = 18;
-    const pylonCount = 10;
-    const pylonTotal = pylonCount * pylonSpacing; // 180
-    const pylonWrapFrontZ = 22;
-    const pylonWrapBackZ = pylonWrapFrontZ - pylonTotal; // -158
-    const stanchionGeo = new THREE.BoxGeometry(0.14, 4.3, 0.18);
-    const visorGeo = new THREE.BoxGeometry(1.2, 0.14, 0.18);
-    const ledBarGeo = new THREE.BoxGeometry(0.95, 0.12, 0.16);
-    const stanchionMat = new THREE.MeshBasicMaterial({ color: 0x29223d });
-    const ledCyanMat = new THREE.MeshBasicMaterial({ color: 0x22d3ee });
-    const ledMagentaMat = new THREE.MeshBasicMaterial({ color: 0xf472b6 });
-    const ledDeadMat = new THREE.MeshBasicMaterial({ color: 0x1d182d });
+    // Calm Slim Highway Light Pylons (8 pairs spaced at 24u covering -168..+24 seamlessly)
+    const pylonSpacing = 24;
+    const pylonCount = 8;
+    const pylonTotal = pylonCount * pylonSpacing; // 192
+    const pylonWrapFrontZ = 24;
+    const pylonWrapBackZ = pylonWrapFrontZ - pylonTotal; // -168
+    const stanchionGeo = new THREE.BoxGeometry(0.12, 4.1, 0.16);
+    const visorGeo = new THREE.BoxGeometry(1.05, 0.12, 0.16);
+    const ledBarGeo = new THREE.BoxGeometry(0.8, 0.1, 0.14);
+    const stanchionMat = new THREE.MeshBasicMaterial({ color: 0x221d36 });
+    const ledCyanMat = new THREE.MeshBasicMaterial({ color: 0x22b8d4 });
+    const ledMagentaMat = new THREE.MeshBasicMaterial({ color: 0xd9649e });
+    const ledDeadMat = new THREE.MeshBasicMaterial({ color: 0x191529 });
 
     const pylonPairs: THREE.Group[] = [];
     for (let i = 0; i < pylonCount; i++) {
@@ -1181,22 +984,19 @@ export function RoadStageCanvas({ chords, bpm, stateRef }: RoadStageCanvasProps)
       for (const side of [-1, 1] as const) {
         const unit = new THREE.Group();
         const post = new THREE.Mesh(stanchionGeo, stanchionMat);
-        post.position.y = 2.15;
-        post.rotation.z = side * 0.1;
+        post.position.y = 2.05;
+        post.rotation.z = side * 0.08;
 
         const visor = new THREE.Mesh(visorGeo, stanchionMat);
-        visor.position.set(-side * 0.68, 4.22, 0);
+        visor.position.set(-side * 0.6, 4.02, 0);
 
         const isWorking = (i + (side === 1 ? 1 : 0)) % 5 !== 0;
         const activeMat = side === -1 ? ledCyanMat : ledMagentaMat;
         const led = new THREE.Mesh(ledBarGeo, isWorking ? activeMat : ledDeadMat);
-        led.position.set(-side * 0.72, 4.12, 0);
+        led.position.set(-side * 0.64, 3.93, 0);
 
         unit.add(post, visor, led);
         unit.position.set(side * (roadWidth / 2 + 1.35), 0, 0);
-        if (i % 5 === 2) {
-          unit.rotation.z = side * 0.05;
-        }
         pair.add(unit);
       }
       scene.add(pair);
@@ -1442,7 +1242,7 @@ export function RoadStageCanvas({ chords, bpm, stateRef }: RoadStageCanvasProps)
         const wrappedZ =
           cityWrapBackZ +
           ((((rawZ - cityWrapBackZ) % cityTotalLength) + cityTotalLength) % cityTotalLength);
-        cityChunks[i].group.position.z = wrappedZ;
+        cityChunks[i].position.z = wrappedZ;
       }
 
       const beatOffset = ((travelDist % beatSpacing) + beatSpacing) % beatSpacing;
@@ -1456,11 +1256,6 @@ export function RoadStageCanvas({ chords, bpm, stateRef }: RoadStageCanvasProps)
           pylonWrapBackZ +
           ((((rawPz - pylonWrapBackZ) % pylonTotal) + pylonTotal) % pylonTotal);
         pylonPairs[i].position.z = wrappedPz;
-      }
-
-      const holoTick = Math.floor(nowMs / 240);
-      for (let i = 0; i < allHolos.length; i++) {
-        allHolos[i].visible = (holoTick + i * 11) % 37 !== 0;
       }
 
       const posAttr = moteGeo.attributes.position as THREE.BufferAttribute;
