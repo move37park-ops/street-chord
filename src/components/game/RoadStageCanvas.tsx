@@ -11,7 +11,12 @@ import {
   ROAD_SPEED,
   SPAWN_Z,
 } from '@/lib/game/constants';
-import { parseChordSymbol, type ChordCategory } from '@/lib/music/chords';
+import {
+  buildSongChordColorMap,
+  CHORD_COLOR_PALETTE,
+  type ChordColorStyle,
+} from '@/lib/game/chordColors';
+import { parseChordSymbol } from '@/lib/music/chords';
 import type { ChordJudgmentRecord, JudgmentType } from '@/types/game';
 import type { ChordEvent } from '@/types/song';
 
@@ -34,14 +39,6 @@ interface RoadStageCanvasProps {
   bpm: number;
   stateRef: React.MutableRefObject<RoadStageStateRef>;
 }
-
-const CATEGORY_STYLE: Record<ChordCategory, { hex: number; css: string; dim: string }> = {
-  major: { hex: 0x22d3ee, css: '#22d3ee', dim: '#0e4a5e' },
-  minor: { hex: 0xf472b6, css: '#f472b6', dim: '#631d46' },
-  seventh: { hex: 0x34d399, css: '#34d399', dim: '#114d3a' },
-  suspended: { hex: 0xa78bfa, css: '#a78bfa', dim: '#3b2466' },
-  other: { hex: 0xfb923c, css: '#fb923c', dim: '#662d11' },
-};
 
 interface ChordGateVisual {
   event: ChordEvent;
@@ -457,7 +454,10 @@ function createMultiNeonCarpetTexture(): THREE.CanvasTexture {
 /**
  * Pixel-art ultra-modern holo-gantry LED chord signboard (256x128 NearestFilter).
  */
-function createPixelChordSignTexture(chordSymbol: string): THREE.CanvasTexture {
+function createPixelChordSignTexture(
+  chordSymbol: string,
+  style: ChordColorStyle,
+): THREE.CanvasTexture {
   const w = 256;
   const h = 128;
   const canvas = document.createElement('canvas');
@@ -465,9 +465,8 @@ function createPixelChordSignTexture(chordSymbol: string): THREE.CanvasTexture {
   canvas.height = h;
   const ctx = canvas.getContext('2d')!;
   const parsed = parseChordSymbol(chordSymbol);
-  const style = CATEGORY_STYLE[parsed?.category ?? 'major'];
 
-  ctx.fillStyle = '#0e0b18';
+  ctx.fillStyle = style.panelBg;
   ctx.fillRect(0, 0, w, h);
 
   // Stepped pixel inner neon frame
@@ -485,12 +484,14 @@ function createPixelChordSignTexture(chordSymbol: string): THREE.CanvasTexture {
   ctx.fillRect(w - 16, h - 13, 6, 3);
 
   // Subtle pixel-dot hologram matrix
-  ctx.fillStyle = '#1b1530';
+  ctx.fillStyle = style.dim;
+  ctx.globalAlpha = 0.35;
   for (let y = 14; y < h - 14; y += 6) {
     for (let x = 14; x < w - 14; x += 6) {
       ctx.fillRect(x, y, 2, 2);
     }
   }
+  ctx.globalAlpha = 1;
 
   // Top telemetry signal strip
   ctx.fillStyle = style.dim;
@@ -1079,7 +1080,8 @@ export function RoadStageCanvas({ chords, bpm, stateRef }: RoadStageCanvasProps)
       rightBeaconMat,
     );
 
-    // 8. Approaching 3D Chord Gates (Multi-Neon Holo-Gantry Highway Signs)
+    // 8. Approaching 3D Chord Gates (Distinct Per-Chord Neon Signboards)
+    const chordColorMap = buildSongChordColorMap(chords);
     const textureCache = new Map<string, THREE.CanvasTexture>();
     const gatePanelGeo = new THREE.PlaneGeometry(6.7, 3.35);
     const gatePillarGeo = new THREE.BoxGeometry(0.24, 3.65, 0.24);
@@ -1089,15 +1091,15 @@ export function RoadStageCanvas({ chords, bpm, stateRef }: RoadStageCanvasProps)
     disposables.push(gatePanelGeo, gatePillarGeo, gateTopBeamGeo, gateFloorBarGeo, gantryMat);
 
     const gateVisuals: ChordGateVisual[] = chords.map((ev) => {
+      const style = chordColorMap.get(ev.chord) ?? CHORD_COLOR_PALETTE[0];
       let tex = textureCache.get(ev.chord);
       if (!tex) {
-        tex = createPixelChordSignTexture(ev.chord);
+        tex = createPixelChordSignTexture(ev.chord, style);
         textureCache.set(ev.chord, tex);
         disposables.push(tex);
       }
 
-      const parsed = parseChordSymbol(ev.chord);
-      const baseColor = CATEGORY_STYLE[parsed?.category ?? 'major'].hex;
+      const baseColor = style.hex;
 
       const group = new THREE.Group();
       const frameMat = new THREE.MeshBasicMaterial({

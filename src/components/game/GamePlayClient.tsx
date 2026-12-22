@@ -25,6 +25,7 @@ import {
 import { ResultOverlay } from '@/components/game/ResultOverlay';
 import type { RoadStageStateRef } from '@/components/game/RoadStageCanvas';
 import { formatDuration } from '@/data/songs';
+import { buildSongChordColorMap, CHORD_COLOR_PALETTE } from '@/lib/game/chordColors';
 import { JudgmentEngine, type EngineSnapshot } from '@/lib/game/judgmentEngine';
 import type { ParsedChord } from '@/lib/music/chords';
 import {
@@ -362,6 +363,10 @@ function GamePlayStage({ song }: { song: Song }) {
     () => Array.from(new Set(song.chords.map((c) => c.chord))).slice(0, 6),
     [song.chords],
   );
+  const chordColorMap = useMemo(() => buildSongChordColorMap(song.chords), [song.chords]);
+  const nextChordStyle = nextTarget
+    ? (chordColorMap.get(nextTarget.chord) ?? CHORD_COLOR_PALETTE[0])
+    : CHORD_COLOR_PALETTE[0];
 
   const selectedDevice = devices.find((d) => d.id === selectedDeviceId);
   const progressMax = Math.max(durationSec, lastChordTime + 3, 1);
@@ -577,14 +582,23 @@ function GamePlayStage({ song }: { song: Song }) {
           </div>
 
           {nextTarget ? (
-            <div className="w-36 border-2 border-pink-400/80 bg-[#191124]/92 px-3 py-2.5 text-right shadow-[4px_4px_0_#06050a] sm:w-44">
-              <p className="font-display text-[10px] font-bold uppercase tracking-wider text-pink-300">
+            <div
+              className="w-36 border-2 bg-[#141120]/92 px-3 py-2.5 text-right shadow-[4px_4px_0_#06050a] sm:w-44"
+              style={{ borderColor: nextChordStyle.css }}
+            >
+              <p
+                className="font-display text-[10px] font-bold uppercase tracking-wider"
+                style={{ color: nextChordStyle.css }}
+              >
                 NEXT
               </p>
               <p className="font-mono-code mt-0.5 text-2xl font-bold text-[#ebe7f5]">
                 {nextTarget.chord}
               </p>
-              <p className="font-mono-code text-[11px] font-semibold text-cyan-300">
+              <p
+                className="font-mono-code text-[11px] font-semibold"
+                style={{ color: nextChordStyle.css }}
+              >
                 {nextTarget.parsed ? nextTarget.parsed.noteNames.join(' · ') : ''}
               </p>
             </div>
